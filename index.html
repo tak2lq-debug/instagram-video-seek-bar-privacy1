@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Instagram Video Seek Bar — プライバシーポリシー / Privacy Policy">
+<title>プライバシーポリシー | Instagram Video Seek Bar</title>
+<style>
+:root{
+  color-scheme:light dark;
+  --bg:#fff;--fg:#181928;--body:#343745;--dim:#5c6272;--line:#e1e4eb;
+  --accent:#6940ad;--accent-ink:#5a3298;--soft:#f4f0fb;--tint:#f7f6fb;
+  --thread:linear-gradient(105deg,#efa542 0%,#e63a7d 48%,#8b48c9 100%);
+  --focus:#5646c5;--pad:clamp(20px,5.2vw,72px);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,"Noto Sans",sans-serif;
+  font-size:100%;line-height:1.75;text-size-adjust:100%;-webkit-text-size-adjust:100%;
+}
+@media(prefers-color-scheme:dark){
+  :root{--bg:#13141c;--fg:#f4f4fc;--body:#d4d6e2;--dim:#aeb2c6;--line:#363746;--tint:#1e1f2d;--soft:#2d2542;--accent:#c5a8fa;--accent-ink:#d8c1ff;--focus:#dbc1fe}
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--fg);overflow-wrap:anywhere}
+body:before{content:"";display:block;height:4px;background:var(--thread)}
+.wrap{max-width:calc(1060px + 2 * var(--pad));margin:auto;padding-inline:var(--pad)}
+.mast{border-bottom:1px solid var(--line)}
+.bar,.brand,.choose,.meta,.heading,.closing,.contact{display:flex;align-items:center}
+.bar{justify-content:space-between;gap:1rem;min-height:86px;padding-block:16px}
+.brand{gap:13px;font-weight:720;font-size:1.19rem;letter-spacing:-.035em;line-height:1.22}
+.mark{width:40px;height:40px;flex:none;border:1px solid #ffffff40;border-radius:10px;background:#101118;color:white}
+.choose{position:relative;max-width:49%;flex:none;color:var(--body)}
+.choose svg{position:absolute;pointer-events:none}
+.globe{left:13px;width:18px}
+.down{right:12px;width:15px}
+select{appearance:none;-webkit-appearance:none;font:inherit;font-weight:550;font-size:.925rem;line-height:1.3;color:var(--fg);background:var(--bg);padding:10px 34px 10px 39px;border:1px solid var(--line);border-radius:10px;cursor:pointer;min-height:43px;max-width:100%}
+select:hover{border-color:var(--dim)}
+a{color:var(--accent-ink);text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--focus);outline-offset:4px;border-radius:5px}
+.fallback{padding-block:15px;display:flex;flex-wrap:wrap;gap:.4rem 1.3rem}
+article{padding-top:clamp(30px,5vw,64px);scroll-margin-top:104px}
+h1,h2,p,ol{margin:0}
+h1{font-size:clamp(2.05rem,4vw,3.2rem);letter-spacing:-.045em;font-weight:740;line-height:1.22;text-wrap:balance}
+h1:lang(ja),h1:lang(zh){letter-spacing:-.018em}
+.meta{gap:12px;margin-top:14px;color:var(--dim);font-size:.9375rem;flex-wrap:wrap}
+.version{font-weight:650;font-size:.81rem;line-height:1.5;letter-spacing:.015em;color:var(--accent-ink);background:var(--soft);border-radius:6px;padding:.18rem .6rem}
+.intro{color:var(--body);font-size:1.07rem;line-height:1.75;border-left:3px solid var(--accent);padding:20px 26px;margin:30px 0 44px;background:var(--tint);border-radius:0 14px 14px 0}
+.layout{display:grid;grid-template-columns:26.5% minmax(0,1fr);gap:6.2%;align-items:start}
+aside{position:sticky;top:26px;max-height:calc(100vh - 52px);overflow:auto}
+.contents{font-size:.84rem;font-weight:740;letter-spacing:.035em;margin:3px 0 14px;text-transform:uppercase}
+ol{list-style:none;padding:0}
+.jump{display:grid;grid-template-columns:1.65rem 1fr;gap:4px;padding:9px 9px 9px 15px;border-left:2px solid var(--line);color:var(--dim);font-size:.915rem;line-height:1.46;text-decoration:none}
+.jump:hover,.jump[aria-current]{color:var(--accent-ink);border-color:var(--accent);background:var(--tint);text-decoration:none;border-radius:0 7px 7px 0}
+.jump:focus-visible{outline-offset:-3px}
+.jump[aria-current]{font-weight:620}
+.idx{color:var(--accent);font-variant-numeric:tabular-nums;letter-spacing:.01em;font-weight:620;font-size:.91em;line-height:1.62}
+details{display:none}
+section{scroll-margin-top:24px;padding:0 0 30px;outline:none}
+section+section{border-top:1px solid var(--line);padding-top:31px}
+h2{display:flex;align-items:baseline;gap:14px;font-size:1.38rem;line-height:1.45;font-weight:700;letter-spacing:-.02em;text-wrap:pretty}
+h2 .idx{font-size:.775em;flex:none}
+section p{font-size:1.015rem;line-height:1.78;color:var(--body);margin-top:13px}
+section:lang(ja) p,section:lang(zh) p{line-height:1.9}
+:lang(ko){word-break:keep-all}
+code{font-family:ui-monospace,Consolas,monospace;font-size:.92em;overflow-wrap:anywhere;color:var(--fg)}
+.contact{width:fit-content;max-width:100%;gap:10px;margin-top:18px;font-weight:630;text-decoration:none;line-height:1.5;padding:7px 0}
+.contact svg,.back svg{height:1.13em;width:1.13em;flex:none}
+.closing{padding:26px 0 38px;margin-top:8px;justify-content:space-between;border-top:1px solid var(--line);gap:1.35rem;color:var(--dim);font-size:.875rem}
+.closing p{max-width:74%}
+.back{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:580;line-height:1.6}
+@media(max-width:880px){
+  .layout{display:block}aside{display:none}
+  details{display:block;margin-bottom:27px;padding:0;border-block:1px solid var(--line)}
+  details[open]{padding-bottom:16px}
+  summary{cursor:pointer;color:var(--accent-ink);font-weight:660;padding:13px 2px}
+  .intro{margin:24px 0 26px}
+  h2{font-size:1.27rem}
+}
+@media(max-width:620px){
+  .bar{min-height:74px;padding-block:13px;gap:10px}
+  .brand{font-size:1rem;gap:9px;max-width:14rem}
+  .mark{height:35px;width:35px;border-radius:9px}
+  .choose{max-width:47%}
+  select{font-size:1rem;max-width:100%;padding:9px 28px 9px 10px}
+  .globe{display:none}.down{right:8px}
+  h1{font-size:clamp(1.68rem,6.2vw,2.15rem)}
+  .meta{font-size:.86rem;margin-top:11px;gap:10px}
+  .intro{padding:15px 17px;font-size:1rem}
+  section p{font-size:1rem;margin-top:12px}
+  section{padding-bottom:25px}
+  section+section{padding-top:25px}
+  .closing{flex-direction:column;align-items:flex-start}
+  .closing p{max-width:100%}
+}
+@media(max-width:460px){
+  .bar{position:relative;flex-direction:column;align-items:flex-start;gap:14px;padding-block:16px}
+  .brand{max-width:100%;font-size:1.05rem}
+  .choose{max-width:100%;width:100%}
+  .globe{display:block}
+  select{width:100%;padding-left:40px}
+  .down{right:13px}
+  article{padding-top:23px;scroll-margin-top:150px}
+}
+@media print{
+  :root{color-scheme:light;--fg:#000;--body:#1c1c1c;--bg:#fff;--dim:#444;--line:#bbb;--soft:#fff;--tint:#fff;--accent:#333;--accent-ink:#222}
+  body:before,aside,details,.choose,.back,.fallback{display:none}
+  .layout{display:block}.wrap{padding:0}
+  h1{font-size:23pt}h2{font-size:14pt;break-after:avoid}
+  section,section+section{padding:12px 0}
+  section p,.intro{font-size:10.5pt;line-height:1.55;orphans:3;widows:3}
+  .intro{margin:14px 0;padding:6px 12px}
+  article{padding-top:15px;break-before:page}
+  article:first-of-type,article[aria-current]{break-before:auto}
+  .contact:after{content:attr(href);display:block;font-size:9pt;font-weight:400}
+  .contact{display:block}
+  .closing p{max-width:100%}
+  .bar{min-height:0;padding-block:9px}
+}
+section:focus-visible{outline:0}
+section:focus-visible h2 .idx{color:var(--accent-ink);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+:lang(ja) p{line-break:strict;text-wrap:pretty}
+</style>
+</head>
+<body>
+<header class="mast"><div class="bar wrap">
+<div class="brand"><svg class="mark" aria-hidden="true" viewBox="0 0 128 128" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"><rect x="29" y="28" width="70" height="72" rx="16"/><path d="M49.8 48.4Q49.8 40.1 57.1 44.2L85 60.3Q91.2 64 85 67.7L57.1 83.8Q49.8 87.9 49.8 79.6Z"/></svg><span lang="en">Instagram Video Seek Bar</span></div>
+<div class="choose" hidden><svg class="globe" aria-hidden="true" focusable="false" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.3" ry="10"/><path d="M2 12h20"/></svg><select id="language" aria-label="表示言語"><option lang="ja" value="ja">日本語</option><option lang="en" value="en">English</option><option lang="ko" value="ko">한국어</option><option lang="zh-CN" value="zh-CN">简体中文</option><option lang="zh-TW" value="zh-TW">繁體中文</option><option lang="de" value="de">Deutsch</option><option lang="es" value="es">Español</option><option lang="fr" value="fr">Français</option><option lang="pt-BR" value="pt-BR">Português (Brasil)</option><option lang="id" value="id">Bahasa Indonesia</option></select><svg class="down" aria-hidden="true" focusable="false" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></div>
+</div></header>
+<nav class="fallback wrap" aria-label="Language"><a lang="ja" href="#ja">日本語</a> <a lang="en" href="#en">English</a> <a lang="ko" href="#ko">한국어</a> <a lang="zh-CN" href="#zh-CN">简体中文</a> <a lang="zh-TW" href="#zh-TW">繁體中文</a> <a lang="de" href="#de">Deutsch</a> <a lang="es" href="#es">Español</a> <a lang="fr" href="#fr">Français</a> <a lang="pt-BR" href="#pt-BR">Português (Brasil)</a> <a lang="id" href="#id">Bahasa Indonesia</a> </nav>
+<main class="wrap">
+<article lang="ja" id="ja" data-language="表示言語">
+<h1>プライバシーポリシー</h1><div class="meta"><span class="version">v1.4.0</span><time datetime="2026-12-31">最終更新日 2026年12月31日</time></div>
+<p class="intro">Instagram Video Seek Bar は、動画や画像の処理と設定の保存をブラウザ内で行います。利用者のデータを開発者に送信することはありません。動画や画像の読み込みに伴い、Instagram や配信元への追加通信が発生する場合があります。</p>
+<div class="layout"><aside><div class="contents">目次</div><nav aria-label="目次"><ol><li><a class="jump" href="#ja-s1"><span class="idx" aria-hidden="true">01</span><span>利用する情報と目的</span></a></li><li><a class="jump" href="#ja-s2"><span class="idx" aria-hidden="true">02</span><span>プレビューと配信元への通信</span></a></li><li><a class="jump" href="#ja-s3"><span class="idx" aria-hidden="true">03</span><span>動画のダウンロード</span></a></li><li><a class="jump" href="#ja-s4"><span class="idx" aria-hidden="true">04</span><span>ブラウザに保存する設定</span></a></li><li><a class="jump" href="#ja-s5"><span class="idx" aria-hidden="true">05</span><span>保存したファイルと共有</span></a></li><li><a class="jump" href="#ja-s6"><span class="idx" aria-hidden="true">06</span><span>データの保持と削除</span></a></li><li><a class="jump" href="#ja-s7"><span class="idx" aria-hidden="true">07</span><span>データ利用の制限</span></a></li><li><a class="jump" href="#ja-s8"><span class="idx" aria-hidden="true">08</span><span>改定とお問い合わせ</span></a></li></ol></nav></aside>
+<div class="body"><details><summary>目次</summary><nav aria-label="目次"><ol><li><a class="jump" href="#ja-s1"><span class="idx" aria-hidden="true">01</span><span>利用する情報と目的</span></a></li><li><a class="jump" href="#ja-s2"><span class="idx" aria-hidden="true">02</span><span>プレビューと配信元への通信</span></a></li><li><a class="jump" href="#ja-s3"><span class="idx" aria-hidden="true">03</span><span>動画のダウンロード</span></a></li><li><a class="jump" href="#ja-s4"><span class="idx" aria-hidden="true">04</span><span>ブラウザに保存する設定</span></a></li><li><a class="jump" href="#ja-s5"><span class="idx" aria-hidden="true">05</span><span>保存したファイルと共有</span></a></li><li><a class="jump" href="#ja-s6"><span class="idx" aria-hidden="true">06</span><span>データの保持と削除</span></a></li><li><a class="jump" href="#ja-s7"><span class="idx" aria-hidden="true">07</span><span>データ利用の制限</span></a></li><li><a class="jump" href="#ja-s8"><span class="idx" aria-hidden="true">08</span><span>改定とお問い合わせ</span></a></li></ol></nav></details>
+<section id="ja-s1" tabindex="-1"><h2><span class="idx" aria-hidden="true">01</span>利用する情報と目的</h2>
+<p>本拡張機能は、Instagram のウェブ版で、表示中のページの URL、投稿の配置や操作ボタンの状態、画像・映像・音声の配信 URL、動画の長さや再生位置などを参照します。これらの情報は、再生操作、投稿の切り替え、画像の拡大、プレビュー、動画や静止画の保存に使用します。</p>
+<p>再生操作のショートカットを判定するため、Instagram 上で押されたキーを確認します。利用者が設定したキーの割り当ては保存しますが、キー入力の履歴は記録しません。</p>
+<p>設定を端末内に保存するために <code>storage</code> 権限を使います。同梱のスクリプトとスタイルを <code>https://www.instagram.com/*</code> にのみ適用し、外部からコードを読み込んで実行することはありません。コメント欄の配置を調整する際も、入力された文章を保存したり開発者に送信したりしません。</p></section>
+<section id="ja-s2" tabindex="-1"><h2><span class="idx" aria-hidden="true">02</span>プレビューと配信元への通信</h2>
+<p>初期設定では、シークバーにカーソルを合わせる前でも、動画の再生中にプレビュー用の映像を先読みすることがあります。映像の一部とプレビュー画像はブラウザのメモリ内に一時的に保持します。先読みを止めるには、設定の「シーク時のプレビュー」で「時刻だけ表示」または「表示しない」を選択してください。</p>
+<p>プレビュー、画像の拡大、新しいタブでの画像表示、動画の保存時に、ブラウザが Instagram や Meta の配信ネットワーク（cdninstagram.com、fbcdn.net）など、元の配信先にアクセスする場合があります。配信先にはリクエスト先の URL、IP アドレス、通常の通信に伴う情報が伝わります。</p></section>
+<section id="ja-s3" tabindex="-1"><h2><span class="idx" aria-hidden="true">03</span>動画のダウンロード</h2>
+<p>保存対象の映像と音声を正しく組み合わせるため、配信 URL、分割データのサイズや取得時刻、映像と音声の一部から計算した照合用の値を、メモリ内で一時的に処理します。この照合の準備は、プレビューがオフの場合でも、ダウンロードボタンを押す前から行うことがあります。</p>
+<p>保存用の映像や音声の取得は、利用者がダウンロードを指示した後に開始します。必要に応じてブラウザ内で映像と音声を結合します。外部の変換サービスにはファイルを送りません。配信 URL、動画、視聴履歴を拡張機能の設定領域に保存することもありません。</p></section>
+<section id="ja-s4" tabindex="-1"><h2><span class="idx" aria-hidden="true">04</span>ブラウザに保存する設定</h2>
+<p>表示言語、外観、再生に関する設定、ショートカット、シークバーのつまみの設定を、ブラウザ内の拡張機能用の保存領域（<code>chrome.storage.local</code>）に保存します。「音量を保存」と「再生速度を保存」は初期設定でオンです。それぞれ個別にオフにできますが、オフにしても最後に保存した値は消去されません。</p>
+<p>つまみに文字や絵文字を指定すると、その内容を端末内に保存します。画像を選んだ場合は、ブラウザ内で小さな PNG 画像を作成し、そのコピーだけを保存します。本拡張機能が画像をアップロードしたり、ブラウザのアカウントを通じて設定を同期したりすることはありません。</p></section>
+<section id="ja-s5" tabindex="-1"><h2><span class="idx" aria-hidden="true">05</span>保存したファイルと共有</h2>
+<p>保存した動画や、動画の一場面から作成した PNG 画像は、利用者が選んだ保存先またはブラウザのダウンロード先に残ります。動画のファイル名には投稿の識別子が、PNG 画像のファイル名には動画内の再生位置が含まれることがあります。</p>
+<p>対応端末で利用者が静止画の共有を選んだ場合に限り、端末の共有機能に PNG ファイルを渡します。投稿の URL は添付しません。共有先でのファイルの取り扱いには、利用者が選択したアプリやサービスのプライバシーポリシーが適用されます。</p></section>
+<section id="ja-s6" tabindex="-1"><h2><span class="idx" aria-hidden="true">06</span>データの保持と削除</h2>
+<p>プレビューや照合に使う一時データは、メモリ内のデータを整理したときや、ページが破棄されたときに解放されます。ブラウザのキャッシュやダウンロード履歴は、ブラウザが別途管理します。</p>
+<p>保存した設定は、変更または削除するまで保持されます。つまみ画像は設定の「削除」で消去でき、キーの割り当てはショートカット欄の「初期値に戻す」でリセットできます。つまみの種類を変えるだけでは、画像は消去されません。Chrome から本拡張機能を削除するとローカル設定は消去されますが、保存済みのファイルや共有先のコピーは残ります。</p></section>
+<section id="ja-s7" tabindex="-1"><h2><span class="idx" aria-hidden="true">07</span>データ利用の制限</h2>
+<p>本拡張機能は、限定使用（Limited Use）の要件を含む Chrome ウェブストアのユーザーデータポリシーに従い、本ポリシーで説明した機能の提供に必要な範囲でのみデータを使用します。データの販売、広告・アクセス解析への利用、開発者が閲覧するための送信は行いません。</p>
+<p>開発者が本拡張機能を通じて氏名、連絡先、位置情報、ログイン認証情報、ダイレクトメッセージ、閲覧履歴を収集することはありません。利用者の追跡、プロファイリング、信用力の評価も行いません。Instagram や各配信元での通信情報の取り扱いには、それぞれのプライバシーポリシーが適用されます。</p></section>
+<section id="ja-s8" tabindex="-1"><h2><span class="idx" aria-hidden="true">08</span>改定とお問い合わせ</h2>
+<p>データの取り扱いに変更があった場合は、本ポリシーと最終更新日を更新します。プライバシーについてのお問い合わせは、Chrome ウェブストアの Instagram Video Seek Bar 掲載ページに記載された開発者の連絡先をご利用ください。</p><a class="contact" referrerpolicy="no-referrer" rel="noreferrer" href="https://chromewebstore.google.com/detail/instagram-video-seek-bar/bpdkfpbijbmoijlhpofnfblimiejcchn?hl=ja">Chrome ウェブストアの掲載ページ<svg aria-hidden="true" focusable="false" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></section>
+</div></div><footer class="closing"><p>Instagram Video Seek Bar は独立した拡張機能です。Instagram または Meta が提供・公認する製品ではありません。</p><a class="back" href="#ja">ページの先頭へ<svg aria-hidden="true" focusable="false" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a></footer></article>
+<article lang="en" id="en" data-language="Language">
+<h1>Privacy Policy</h1><div class="meta"><span class="version">v1.4.0</span><time datetime="2026-12-31">Updated December 31, 2026</time></div>
+<p class="intro">Instagram Video Seek Bar processes media and settings in your browser. The extension does not send your data to the developer. Loading media may require additional requests to Instagram or its media providers.</p>
+<div class="layout"><aside><div class="contents">On this page</div><nav aria-label="On this page"><ol><li><a class="jump" href="#en-s1"><span class="idx" aria-hidden="true">01</span><span>What the extension accesses</span></a></li><li><a class="jump" href="#en-s2"><span class="idx" aria-hidden="true">02</span><span>Previews and network requests</span></a></li><li><a class="jump" href="#en-s3"><span class="idx" aria-hidden="true">03</span><span>Video downloads</span></a></li><li><a class="jump" href="#en-s4"><span class="idx" aria-hidden="true">04</span><span>Local settings</span></a></li><li><a class="jump" href="#en-s5"><span class="idx" aria-hidden="true">05</span><span>Saved files and sharing</span></a></li><li><a class="jump" href="#en-s6"><span class="idx" aria-hidden="true">06</span><span>Retention and deletion</span></a></li><li><a class="jump" href="#en-s7"><span class="idx" aria-hidden="true">07</span><span>Limited use</span></a></li><li><a class="jump" href="#en-s8"><span class="idx" aria-hidden="true">08</span><span>Changes and contact</span></a></li></ol></nav></aside>
+<div class="body"><details><summary>On this page</summary><nav aria-label="On this page"><ol><li><a class="jump" href="#en-s1"><span class="idx" aria-hidden="true">01</span><span>What the extension accesses</span></a></li><li><a class="jump" href="#en-s2"><span class="idx" aria-hidden="true">02</span><span>Previews and network requests</span></a></li><li><a class="jump" href="#en-s3"><span class="idx" aria-hidden="true">03</span><span>Video downloads</span></a></li><li><a class="jump" href="#en-s4"><span class="idx" aria-hidden="true">04</span><span>Local settings</span></a></li><li><a class="jump" href="#en-s5"><span class="idx" aria-hidden="true">05</span><span>Saved files and sharing</span></a></li><li><a class="jump" href="#en-s6"><span class="idx" aria-hidden="true">06</span><span>Retention and deletion</span></a></li><li><a class="jump" href="#en-s7"><span class="idx" aria-hidden="true">07</span><span>Limited use</span></a></li><li><a class="jump" href="#en-s8"><span class="idx" aria-hidden="true">08</span><span>Changes and contact</span></a></li></ol></nav></details>
+<section id="en-s1" tabindex="-1"><h2><span class="idx" aria-hidden="true">01</span>What the extension accesses</h2>
+<p>The extension runs on www.instagram.com. It reads the current page URL, the layout and controls of posts, and information about images, videos and audio, including media URLs, playback position and duration. It uses this information to display controls, navigate posts, enlarge photos, preview frames and save media.</p>
+<p>The extension checks key presses on Instagram to recognize playback shortcuts. It saves the shortcuts you assign, but does not keep a log of what you type.</p>
+<p>The <code>storage</code> permission lets the extension save settings locally. It runs its bundled scripts and styles only on <code>https://www.instagram.com/*</code> and does not load remote code. It adjusts the layout of comments without saving what you type or sending it to the developer.</p></section>
+<section id="en-s2" tabindex="-1"><h2><span class="idx" aria-hidden="true">02</span>Previews and network requests</h2>
+<p>By default, the extension can preload frames during playback, before you move the pointer over the seek bar. It temporarily holds video segments and preview images in browser memory. Choose “Time only” or “Off” under “Seek preview” to stop preloading frame previews.</p>
+<p>Previews, photo zoom, opening an image in a new tab and saving a video may cause the browser to request media from the original source, including Instagram and Meta’s delivery networks (cdninstagram.com and fbcdn.net). These services receive the requested URL, your IP address and standard request information.</p></section>
+<section id="en-s3" tabindex="-1"><h2><span class="idx" aria-hidden="true">03</span>Video downloads</h2>
+<p>To match the correct video and audio, the extension temporarily processes media URLs, segment sizes, request times and values calculated from small samples of video and audio in memory. This can happen before you select Download, even if previews are off.</p>
+<p>Only when you request a download does the extension fetch media for the saved file. If needed, it combines video and audio in your browser. It does not send files to an online conversion service or save media URLs, videos or viewing history in extension settings.</p></section>
+<section id="en-s4" tabindex="-1"><h2><span class="idx" aria-hidden="true">04</span>Local settings</h2>
+<p>The extension uses the browser’s local extension <code>storage</code> (<code>chrome.storage.local</code>) for language, appearance, player preferences, keyboard shortcuts and your choice of a seek bar handle. Remembering the last volume and playback speed is on by default. You can turn each option off separately. Turning it off does not erase the last saved value.</p>
+<p>If you choose a character or emoji, it is saved locally. If you choose an image, the extension creates a small PNG in your browser and saves only that copy. It does not upload the image or sync these settings through your browser account.</p></section>
+<section id="en-s5" tabindex="-1"><h2><span class="idx" aria-hidden="true">05</span>Saved files and sharing</h2>
+<p>Videos and PNG frames you save remain in your chosen location or the browser’s download folder. A video filename may include the post identifier. A PNG filename may include the playback time.</p>
+<p>On supported devices, if you choose to share a frame, the extension passes the PNG file to the system share sheet. It does not include the post URL. The app or service you select handles the file under its own privacy policy.</p></section>
+<section id="en-s6" tabindex="-1"><h2><span class="idx" aria-hidden="true">06</span>Retention and deletion</h2>
+<p>Temporary media data used for previews and matching is released as it is cleared or when the page is unloaded. Browser caching and download history are managed separately by the browser.</p>
+<p>Local settings remain until changed, deleted or cleared when you uninstall the extension in Chrome. Use “Remove” to delete a custom handle image and “Reset to defaults” in the shortcuts section to reset key assignments. Switching handle styles does not delete a saved image. Uninstalling the extension does not delete files you saved or shared.</p></section>
+<section id="en-s7" tabindex="-1"><h2><span class="idx" aria-hidden="true">07</span>Limited use</h2>
+<p>The extension follows the Chrome Web Store User Data Policy, including its Limited Use requirements. It uses data only to provide the features described here. It does not sell user data, use it for advertising or analytics, or send it to the developer for review.</p>
+<p>The extension does not collect names, contact details, location, login credentials, direct messages or browsing history for the developer. It does not track or profile users or assess creditworthiness. Instagram and its media providers handle requests under their own privacy policies.</p></section>
+<section id="en-s8" tabindex="-1"><h2><span class="idx" aria-hidden="true">08</span>Changes and contact</h2>
+<p>If data practices change, this policy and its update date will be revised. For privacy questions, use the contact or support information on the Instagram Video Seek Bar listing in the Chrome Web Store.</p><a class="contact" referrerpolicy="no-referrer" rel="noreferrer" href="https://chromewebstore.google.com/detail/instagram-video-seek-bar/bpdkfpbijbmoijlhpofnfblimiejcchn?hl=en">View the listing in the Chrome Web Store<svg aria-hidden="true" focusable="false" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></section>
+</div></div><footer class="closing"><p>Instagram Video Seek Bar is an independent extension. It is not provided or endorsed by Instagram or Meta.</p><a class="back" href="#en">Back to top<svg aria-hidden="true" focusable="false" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a></footer></article>
+<article lang="ko" id="ko" data-language="언어">
+<h1>개인정보 처리방침</h1><div class="meta"><span class="version">v1.4.0</span><time datetime="2026-12-31">최종 수정일 2026년 12월 31일</time></div>
+<p class="intro">Instagram Video Seek Bar는 브라우저에서 미디어와 설정을 처리합니다. 이 확장 프로그램은 사용자 데이터를 개발자에게 전송하지 않습니다. 미디어를 불러올 때 브라우저가 Instagram이나 미디어 제공업체에 추가 요청을 보낼 수 있습니다.</p>
+<div class="layout"><aside><div class="contents">목차</div><nav aria-label="목차"><ol><li><a class="jump" href="#ko-s1"><span class="idx" aria-hidden="true">01</span><span>확장 프로그램이 접근하는 정보</span></a></li><li><a class="jump" href="#ko-s2"><span class="idx" aria-hidden="true">02</span><span>미리보기와 네트워크 요청</span></a></li><li><a class="jump" href="#ko-s3"><span class="idx" aria-hidden="true">03</span><span>동영상 다운로드</span></a></li><li><a class="jump" href="#ko-s4"><span class="idx" aria-hidden="true">04</span><span>기기에 저장되는 설정</span></a></li><li><a class="jump" href="#ko-s5"><span class="idx" aria-hidden="true">05</span><span>파일 저장과 공유</span></a></li><li><a class="jump" href="#ko-s6"><span class="idx" aria-hidden="true">06</span><span>보관 및 삭제</span></a></li><li><a class="jump" href="#ko-s7"><span class="idx" aria-hidden="true">07</span><span>데이터 사용 제한</span></a></li><li><a class="jump" href="#ko-s8"><span class="idx" aria-hidden="true">08</span><span>방침 변경 및 문의</span></a></li></ol></nav></aside>
+<div class="body"><details><summary>목차</summary><nav aria-label="목차"><ol><li><a class="jump" href="#ko-s1"><span class="idx" aria-hidden="true">01</span><span>확장 프로그램이 접근하는 정보</span></a></li><li><a class="jump" href="#ko-s2"><span class="idx" aria-hidden="true">02</span><span>미리보기와 네트워크 요청</span></a></li><li><a class="jump" href="#ko-s3"><span class="idx" aria-hidden="true">03</span><span>동영상 다운로드</span></a></li><li><a class="jump" href="#ko-s4"><span class="idx" aria-hidden="true">04</span><span>기기에 저장되는 설정</span></a></li><li><a class="jump" href="#ko-s5"><span class="idx" aria-hidden="true">05</span><span>파일 저장과 공유</span></a></li><li><a class="jump" href="#ko-s6"><span class="idx" aria-hidden="true">06</span><span>보관 및 삭제</span></a></li><li><a class="jump" href="#ko-s7"><span class="idx" aria-hidden="true">07</span><span>데이터 사용 제한</span></a></li><li><a class="jump" href="#ko-s8"><span class="idx" aria-hidden="true">08</span><span>방침 변경 및 문의</span></a></li></ol></nav></details>
+<section id="ko-s1" tabindex="-1"><h2><span class="idx" aria-hidden="true">01</span>확장 프로그램이 접근하는 정보</h2>
+<p>확장 프로그램은 www.instagram.com에서 작동합니다. 현재 페이지의 URL, 게시물의 배치와 조작 버튼, 이미지·동영상·오디오 관련 정보를 읽습니다. 여기에는 미디어 URL, 재생 위치, 재생 시간이 포함됩니다. 이 정보는 조작 버튼 표시, 게시물 간 이동, 사진 확대, 동영상 장면 미리보기, 미디어 저장에 사용됩니다.</p>
+<p>확장 프로그램은 재생 단축키를 인식하기 위해 Instagram에서 누른 키를 확인합니다. 사용자가 지정한 단축키는 저장하지만 키 입력 내역은 기록하지 않습니다.</p>
+<p>확장 프로그램은 <code>storage</code> 권한으로 설정을 기기에 저장합니다. 확장 프로그램에 포함된 스크립트와 스타일은 <code>https://www.instagram.com/*</code> 에서만 실행하거나 적용하며, 외부 서버에서 코드를 불러오지 않습니다. 댓글 영역의 배치를 조정할 때 사용자가 입력한 내용을 저장하거나 개발자에게 전송하지 않습니다.</p></section>
+<section id="ko-s2" tabindex="-1"><h2><span class="idx" aria-hidden="true">02</span>미리보기와 네트워크 요청</h2>
+<p>기본 설정에서는 동영상 재생 중에 마우스 포인터를 탐색 바 위로 옮기기 전에도 미리 볼 장면을 불러올 수 있습니다. 동영상 일부와 미리보기 이미지는 브라우저 메모리에 잠시 보관됩니다. 장면을 미리 불러오지 않으려면 ‘탐색 미리보기’에서 ‘시간만 표시’ 또는 ‘표시 안 함’을 선택하세요.</p>
+<p>장면을 미리 보거나 사진을 확대할 때, 이미지를 새 탭에서 열거나 동영상을 저장할 때 브라우저가 원래 제공처에 미디어를 요청할 수 있습니다. 제공처에는 Instagram과 Meta의 콘텐츠 전송 네트워크(cdninstagram.com 및 fbcdn.net)가 포함됩니다. 해당 서비스는 요청한 URL, 사용자의 IP 주소, 일반적인 네트워크 요청 정보를 받습니다.</p></section>
+<section id="ko-s3" tabindex="-1"><h2><span class="idx" aria-hidden="true">03</span>동영상 다운로드</h2>
+<p>올바른 영상과 오디오를 짝지으려면 재생 중인 미디어를 식별해야 합니다. 이를 위해 확장 프로그램은 미디어 URL, 구간별 데이터 크기, 요청 시각, 영상과 오디오의 일부를 표본으로 계산한 값을 메모리에서 일시적으로 처리합니다. 미리보기를 꺼도 ‘동영상 다운로드’를 누르기 전에 이 처리가 이루어질 수 있습니다.</p>
+<p>저장할 파일에 필요한 미디어는 사용자가 다운로드를 요청한 후에만 가져옵니다. 필요한 경우 브라우저에서 영상과 오디오를 합칩니다. 파일을 온라인 변환 서비스에 보내지 않으며 미디어 URL, 동영상, 시청 기록을 확장 프로그램 설정에 저장하지 않습니다.</p></section>
+<section id="ko-s4" tabindex="-1"><h2><span class="idx" aria-hidden="true">04</span>기기에 저장되는 설정</h2>
+<p>확장 프로그램은 브라우저의 로컬 확장 프로그램 저장소(<code>chrome.storage.local</code>)에 언어, 화면 표시 방식, 플레이어 설정, 키보드 단축키, 탐색 바의 슬라이더 손잡이 설정을 저장합니다. ‘음량 기억’과 ‘재생 속도 기억’은 기본적으로 켜져 있습니다. 각 옵션은 따로 끌 수 있으며, 옵션을 꺼도 마지막으로 저장한 값은 삭제되지 않습니다.</p>
+<p>슬라이더 손잡이에 사용할 문자나 이모지를 선택하면 기기에 저장됩니다. 이미지를 선택하면 브라우저에서 작은 PNG 파일을 만들어 이 사본만 저장합니다. 이미지를 업로드하거나 브라우저 계정을 통해 설정을 동기화하지 않습니다.</p></section>
+<section id="ko-s5" tabindex="-1"><h2><span class="idx" aria-hidden="true">05</span>파일 저장과 공유</h2>
+<p>저장한 동영상과 PNG 형식의 장면 이미지는 사용자가 선택한 위치나 브라우저의 다운로드 폴더에 남습니다. 동영상 파일 이름에는 게시물 식별자가, PNG 파일 이름에는 해당 장면의 재생 시점이 포함될 수 있습니다.</p>
+<p>공유를 지원하는 기기에서 사용자가 장면 공유를 선택하면 확장 프로그램은 시스템 공유 메뉴에 PNG 파일을 전달합니다. 게시물 URL은 포함하지 않습니다. 사용자가 선택한 앱이나 서비스는 자체 개인정보 처리방침에 따라 파일을 처리합니다.</p></section>
+<section id="ko-s6" tabindex="-1"><h2><span class="idx" aria-hidden="true">06</span>보관 및 삭제</h2>
+<p>미리보기와 미디어 식별에 사용한 임시 데이터는 확장 프로그램이 데이터를 정리하거나 브라우저가 페이지를 닫을 때 메모리에서 삭제됩니다. 브라우저는 캐시와 다운로드 기록을 별도로 관리합니다.</p>
+<p>기기에 저장된 설정은 사용자가 변경하거나 삭제할 때까지 유지되며, Chrome에서 확장 프로그램을 제거하면 지워집니다. 손잡이에 사용할 이미지를 지우려면 ‘삭제’를, 단축키 설정을 초기화하려면 ‘키보드 단축키’에서 ‘기본값 복원’을 선택하세요. 손잡이 스타일을 바꿔도 저장한 이미지는 삭제되지 않습니다. 확장 프로그램을 제거해도 이미 저장하거나 공유한 파일은 삭제되지 않습니다.</p></section>
+<section id="ko-s7" tabindex="-1"><h2><span class="idx" aria-hidden="true">07</span>데이터 사용 제한</h2>
+<p>이 확장 프로그램은 제한적 사용 요건을 포함한 Chrome 웹 스토어 사용자 데이터 정책을 따릅니다. 데이터는 이 방침에 설명된 기능을 제공하는 데에만 사용합니다. 사용자 데이터를 판매하거나 광고 또는 분석에 사용하지 않으며, 개발자가 검토할 수 있도록 전송하지도 않습니다.</p>
+<p>확장 프로그램은 개발자에게 제공할 목적으로 사용자의 이름, 연락처, 위치, 로그인 정보, 다이렉트 메시지 또는 인터넷 방문 기록을 수집하지 않습니다. 사용자를 추적하거나 사용자 프로필을 작성하지 않으며 신용도를 평가하지도 않습니다. Instagram과 미디어 제공업체는 각자의 개인정보 처리방침에 따라 요청을 처리합니다.</p></section>
+<section id="ko-s8" tabindex="-1"><h2><span class="idx" aria-hidden="true">08</span>방침 변경 및 문의</h2>
+<p>데이터 처리 방식이 바뀌면 이 방침과 최종 수정일을 갱신합니다. 개인정보 보호에 관한 문의는 Chrome 웹 스토어의 Instagram Video Seek Bar 상세 페이지에 안내된 연락처나 지원 정보를 이용해 주세요.</p><a class="contact" referrerpolicy="no-referrer" rel="noreferrer" href="https://chromewebstore.google.com/detail/instagram-video-seek-bar/bpdkfpbijbmoijlhpofnfblimiejcchn?hl=ko">Chrome 웹 스토어에서 보기<svg aria-hidden="true" focusable="false" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></section>
+</div></div><footer class="closing"><p>Instagram Video Seek Bar는 독립적으로 개발된 확장 프로그램입니다. Instagram과 Meta는 이 확장 프로그램을 제공하거나 공식적으로 추천하지 않습니다.</p><a class="back" href="#ko">맨 위로<svg aria-hidden="true" focusable="false" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a></footer></article>
+<article lang="zh-CN" id="zh-CN" data-language="语言">
+<h1>隐私政策</h1><div class="meta"><span class="version">v1.4.0</span><time datetime="2026-12-31">更新于 2026 年 12 月 31 日</time></div>
+<p class="intro">Instagram Video Seek Bar 在您的浏览器中处理媒体内容和设置。本扩展程序不会将您的数据发送给开发者。加载媒体内容时，浏览器可能需要向 Instagram 或其媒体服务提供商发送额外请求。</p>
+<div class="layout"><aside><div class="contents">本页目录</div><nav aria-label="本页目录"><ol><li><a class="jump" href="#zh-CN-s1"><span class="idx" aria-hidden="true">01</span><span>扩展程序访问的信息</span></a></li><li><a class="jump" href="#zh-CN-s2"><span class="idx" aria-hidden="true">02</span><span>预览和网络请求</span></a></li><li><a class="jump" href="#zh-CN-s3"><span class="idx" aria-hidden="true">03</span><span>视频下载</span></a></li><li><a class="jump" href="#zh-CN-s4"><span class="idx" aria-hidden="true">04</span><span>本地设置</span></a></li><li><a class="jump" href="#zh-CN-s5"><span class="idx" aria-hidden="true">05</span><span>文件保存与分享</span></a></li><li><a class="jump" href="#zh-CN-s6"><span class="idx" aria-hidden="true">06</span><span>数据保留与删除</span></a></li><li><a class="jump" href="#zh-CN-s7"><span class="idx" aria-hidden="true">07</span><span>数据用途限制</span></a></li><li><a class="jump" href="#zh-CN-s8"><span class="idx" aria-hidden="true">08</span><span>政策变更与联系方式</span></a></li></ol></nav></aside>
+<div class="body"><details><summary>本页目录</summary><nav aria-label="本页目录"><ol><li><a class="jump" href="#zh-CN-s1"><span class="idx" aria-hidden="true">01</span><span>扩展程序访问的信息</span></a></li><li><a class="jump" href="#zh-CN-s2"><span class="idx" aria-hidden="true">02</span><span>预览和网络请求</span></a></li><li><a class="jump" href="#zh-CN-s3"><span class="idx" aria-hidden="true">03</span><span>视频下载</span></a></li><li><a class="jump" href="#zh-CN-s4"><span class="idx" aria-hidden="true">04</span><span>本地设置</span></a></li><li><a class="jump" href="#zh-CN-s5"><span class="idx" aria-hidden="true">05</span><span>文件保存与分享</span></a></li><li><a class="jump" href="#zh-CN-s6"><span class="idx" aria-hidden="true">06</span><span>数据保留与删除</span></a></li><li><a class="jump" href="#zh-CN-s7"><span class="idx" aria-hidden="true">07</span><span>数据用途限制</span></a></li><li><a class="jump" href="#zh-CN-s8"><span class="idx" aria-hidden="true">08</span><span>政策变更与联系方式</span></a></li></ol></nav></details>
+<section id="zh-CN-s1" tabindex="-1"><h2><span class="idx" aria-hidden="true">01</span>扩展程序访问的信息</h2>
+<p>本扩展程序在 www.instagram.com 上运行。它会读取当前页面的网址、帖子的布局和控件，以及图片、视频和音频的相关信息，包括媒体网址、播放位置和时长。这些信息用于显示控件、切换帖子、放大照片、预览视频画面和保存媒体文件。</p>
+<p>为识别播放快捷键，本扩展程序会检查您在 Instagram 上按下的键。它会保存您指定的快捷键，但不会记录您的输入历史。</p>
+<p>本扩展程序使用 <code>storage</code> 权限在本地保存设置。它只在网址符合 <code>https://www.instagram.com/*</code> 的页面上运行自带的脚本并应用自带的样式，不会加载远程代码。调整评论区布局时，本扩展程序不会保存您输入的内容，也不会将其发送给开发者。</p></section>
+<section id="zh-CN-s2" tabindex="-1"><h2><span class="idx" aria-hidden="true">02</span>预览和网络请求</h2>
+<p>默认情况下，播放视频时，即使您尚未将鼠标指针移至进度条上，本扩展程序也可能提前加载预览画面。视频片段和预览图暂存在浏览器内存中。如需停止预加载，请在“拖动时预览”中选择“仅显示时间”或“关闭”。</p>
+<p>预览视频画面、放大照片、在新标签页中打开图片或保存视频时，浏览器可能会向原始来源请求媒体内容。这些来源包括 Instagram 和 Meta 的内容分发网络（cdninstagram.com 和 fbcdn.net）。相关服务会收到您请求的网址、您的 IP 地址以及常规网络请求信息。</p></section>
+<section id="zh-CN-s3" tabindex="-1"><h2><span class="idx" aria-hidden="true">03</span>视频下载</h2>
+<p>为匹配正确的视频和音频，本扩展程序会在内存中临时处理媒体网址、分段大小、请求时间，以及从少量视频和音频样本中计算出的匹配值。即使关闭了预览，这些处理也可能在您点击“下载视频”之前进行。</p>
+<p>只有在您请求下载后，本扩展程序才会获取用于生成下载文件的媒体内容。必要时，它会在浏览器中合并视频和音频。它不会将文件发送到在线转换服务，也不会将媒体网址、视频或观看历史记录保存在扩展程序的设置中。</p></section>
+<section id="zh-CN-s4" tabindex="-1"><h2><span class="idx" aria-hidden="true">04</span>本地设置</h2>
+<p>本扩展程序使用浏览器的扩展程序本地存储空间（<code>chrome.storage.local</code>）保存语言、外观、播放器偏好设置、键盘快捷键和进度条滑块样式。默认开启“记住音量”和“记住播放速度”。您可以单独关闭其中任一选项，关闭后仍会保留上次保存的值。</p>
+<p>如果您选择字符或表情符号作为滑块，所选内容会保存在本地。如果您选择图片，本扩展程序会在浏览器中生成一份小尺寸的 PNG 副本，并且只保存该副本。它不会上传图片，也不会通过浏览器账号同步这些设置。</p></section>
+<section id="zh-CN-s5" tabindex="-1"><h2><span class="idx" aria-hidden="true">05</span>文件保存与分享</h2>
+<p>您保存的视频和 PNG 格式的视频截图会保留在您选择的位置或浏览器的下载文件夹中。视频文件名可能包含帖子标识符，PNG 文件名可能包含该画面在视频中的播放时间。</p>
+<p>在支持分享的设备上，如果您选择分享视频截图，本扩展程序会将 PNG 文件交给系统分享面板，不会附带帖子网址。您选择的应用或服务将根据其自身的隐私政策处理该文件。</p></section>
+<section id="zh-CN-s6" tabindex="-1"><h2><span class="idx" aria-hidden="true">06</span>数据保留与删除</h2>
+<p>用于预览和匹配的临时媒体数据会在扩展程序清理这些数据或浏览器卸载页面时从内存中释放。浏览器会单独管理缓存和下载历史记录。</p>
+<p>本地设置会一直保留，直到您更改或删除这些设置，或从 Chrome 中卸载本扩展程序。选择“移除”即可删除自定义滑块图片。在“键盘快捷键”下选择“恢复默认值”即可重置快捷键。切换滑块样式不会删除已保存的图片。卸载本扩展程序也不会删除您已保存或分享的文件。</p></section>
+<section id="zh-CN-s7" tabindex="-1"><h2><span class="idx" aria-hidden="true">07</span>数据用途限制</h2>
+<p>本扩展程序遵守 Chrome 应用商店的用户数据政策，包括其中的有限使用要求。数据仅用于提供本政策所述的功能。本扩展程序不会出售用户数据，不会将其用于广告或分析，也不会将其发送给开发者审阅。</p>
+<p>本扩展程序不会为开发者收集您的姓名、联系方式、位置信息、登录凭据、私信或浏览历史记录。它不会跟踪用户、建立用户画像或评估用户的信用状况。Instagram 及其媒体服务提供商会根据各自的隐私政策处理请求。</p></section>
+<section id="zh-CN-s8" tabindex="-1"><h2><span class="idx" aria-hidden="true">08</span>政策变更与联系方式</h2>
+<p>如果数据处理方式发生变化，我们会修订本政策并更新日期。如有隐私方面的问题，请通过 Chrome 应用商店中 Instagram Video Seek Bar 详情页列出的联系方式或支持渠道与我们联系。</p><a class="contact" referrerpolicy="no-referrer" rel="noreferrer" href="https://chromewebstore.google.com/detail/instagram-video-seek-bar/bpdkfpbijbmoijlhpofnfblimiejcchn?hl=zh-CN">在 Chrome 应用商店中查看<svg aria-hidden="true" focusable="false" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></section>
+</div></div><footer class="closing"><p>Instagram Video Seek Bar 是独立开发的扩展程序。Instagram 和 Meta 均不提供本扩展程序，也未对其作出官方推荐。</p><a class="back" href="#zh-CN">返回顶部<svg aria-hidden="true" focusable="false" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a></footer></article>
+<article lang="zh-TW" id="zh-TW" data-language="語言">
+<h1>隱私權政策</h1><div class="meta"><span class="version">v1.4.0</span><time datetime="2026-12-31">更新於 2026 年 12 月 31 日</time></div>
+<p class="intro">Instagram Video Seek Bar 會在您的瀏覽器中處理媒體內容和設定。本擴充功能不會將您的資料傳送給開發人員。載入媒體內容時，瀏覽器可能需要向 Instagram 或其媒體服務供應商發出額外要求。</p>
+<div class="layout"><aside><div class="contents">本頁目錄</div><nav aria-label="本頁目錄"><ol><li><a class="jump" href="#zh-TW-s1"><span class="idx" aria-hidden="true">01</span><span>擴充功能存取的資訊</span></a></li><li><a class="jump" href="#zh-TW-s2"><span class="idx" aria-hidden="true">02</span><span>預覽與網路要求</span></a></li><li><a class="jump" href="#zh-TW-s3"><span class="idx" aria-hidden="true">03</span><span>影片下載</span></a></li><li><a class="jump" href="#zh-TW-s4"><span class="idx" aria-hidden="true">04</span><span>儲存在裝置上的設定</span></a></li><li><a class="jump" href="#zh-TW-s5"><span class="idx" aria-hidden="true">05</span><span>儲存與分享檔案</span></a></li><li><a class="jump" href="#zh-TW-s6"><span class="idx" aria-hidden="true">06</span><span>資料保留與刪除</span></a></li><li><a class="jump" href="#zh-TW-s7"><span class="idx" aria-hidden="true">07</span><span>資料使用限制</span></a></li><li><a class="jump" href="#zh-TW-s8"><span class="idx" aria-hidden="true">08</span><span>政策變更與聯絡方式</span></a></li></ol></nav></aside>
+<div class="body"><details><summary>本頁目錄</summary><nav aria-label="本頁目錄"><ol><li><a class="jump" href="#zh-TW-s1"><span class="idx" aria-hidden="true">01</span><span>擴充功能存取的資訊</span></a></li><li><a class="jump" href="#zh-TW-s2"><span class="idx" aria-hidden="true">02</span><span>預覽與網路要求</span></a></li><li><a class="jump" href="#zh-TW-s3"><span class="idx" aria-hidden="true">03</span><span>影片下載</span></a></li><li><a class="jump" href="#zh-TW-s4"><span class="idx" aria-hidden="true">04</span><span>儲存在裝置上的設定</span></a></li><li><a class="jump" href="#zh-TW-s5"><span class="idx" aria-hidden="true">05</span><span>儲存與分享檔案</span></a></li><li><a class="jump" href="#zh-TW-s6"><span class="idx" aria-hidden="true">06</span><span>資料保留與刪除</span></a></li><li><a class="jump" href="#zh-TW-s7"><span class="idx" aria-hidden="true">07</span><span>資料使用限制</span></a></li><li><a class="jump" href="#zh-TW-s8"><span class="idx" aria-hidden="true">08</span><span>政策變更與聯絡方式</span></a></li></ol></nav></details>
+<section id="zh-TW-s1" tabindex="-1"><h2><span class="idx" aria-hidden="true">01</span>擴充功能存取的資訊</h2>
+<p>本擴充功能會在 www.instagram.com 上執行，讀取目前網頁的網址、貼文版面配置和控制項，以及圖片、影片和音訊的相關資訊，包括媒體網址、播放位置及總長度。這些資訊用於顯示控制項、切換貼文、放大相片、預覽影片畫面及儲存媒體檔案。</p>
+<p>為了辨識播放快速鍵，本擴充功能會檢查您在 Instagram 上按下的按鍵。系統會儲存您指定的快速鍵，但不會記錄您的輸入歷程。</p>
+<p>本擴充功能使用 <code>storage</code> 權限將設定儲存在裝置上。隨附的指令碼和樣式只會在符合 <code>https://www.instagram.com/*</code> 的網頁上執行及套用，不會載入遠端程式碼。調整留言區的版面配置時，本擴充功能不會儲存您輸入的內容，也不會將內容傳送給開發人員。</p></section>
+<section id="zh-TW-s2" tabindex="-1"><h2><span class="idx" aria-hidden="true">02</span>預覽與網路要求</h2>
+<p>根據預設，影片播放時，即使您還沒將滑鼠游標移到進度列上，本擴充功能也可能預先載入預覽畫面。影片片段和預覽圖片會暫存在瀏覽器的記憶體中。如要停止預先載入，請在「拖曳時預覽」中選取「僅顯示時間」或「關閉」。</p>
+<p>預覽影片畫面、放大相片、在新分頁中開啟圖片或儲存影片時，瀏覽器可能會向原始來源要求媒體內容。這些來源包括 Instagram 和 Meta 的內容傳遞網路（cdninstagram.com 和 fbcdn.net）。這些服務會收到您要求存取的網址、您的 IP 位址，以及一般網路要求所包含的資訊。</p></section>
+<section id="zh-TW-s3" tabindex="-1"><h2><span class="idx" aria-hidden="true">03</span>影片下載</h2>
+<p>為了正確配對影像與音訊，本擴充功能會在記憶體中暫時處理媒體網址、各片段的大小、發出要求的時間，以及從少量影像和音訊樣本計算出的比對值。即使已關閉預覽功能，這些處理作業也可能在您點選「下載影片」前進行。</p>
+<p>本擴充功能只會在您要求下載後，才擷取製作下載檔案所需的媒體內容，並視需要在瀏覽器中合併影像與音訊。檔案不會傳送至線上轉檔服務，媒體網址、影片或觀看記錄也不會儲存在擴充功能的設定中。</p></section>
+<section id="zh-TW-s4" tabindex="-1"><h2><span class="idx" aria-hidden="true">04</span>儲存在裝置上的設定</h2>
+<p>本擴充功能會將語言、外觀、播放器偏好設定、鍵盤快速鍵和進度列滑塊樣式，儲存在瀏覽器的擴充功能本機儲存空間（<code>chrome.storage.local</code>）。「記住音量」和「記住播放速度」預設為開啟。您可以分別關閉這兩個選項，關閉後仍會保留上次儲存的值。</p>
+<p>如果您選擇以字元或表情符號當作滑塊，所選內容會儲存在裝置上。如果您選擇圖片，本擴充功能會在瀏覽器中製作一份縮小的 PNG 副本，並且只儲存這份副本。本擴充功能不會上傳圖片，也不會透過瀏覽器帳戶同步這些設定。</p></section>
+<section id="zh-TW-s5" tabindex="-1"><h2><span class="idx" aria-hidden="true">05</span>儲存與分享檔案</h2>
+<p>您儲存的影片及 PNG 格式的影片截圖會保留在您選擇的位置或瀏覽器的下載資料夾中。影片檔名可能包含貼文識別碼，PNG 檔名則可能包含該畫面在影片中的播放時間。</p>
+<p>在支援分享功能的裝置上，如果您選擇分享影片截圖，本擴充功能就會將 PNG 檔案交給系統的分享選單，不會附上貼文網址。您選擇的應用程式或服務會依照其隱私權政策處理該檔案。</p></section>
+<section id="zh-TW-s6" tabindex="-1"><h2><span class="idx" aria-hidden="true">06</span>資料保留與刪除</h2>
+<p>用於預覽及比對的暫存媒體資料會在擴充功能清理這些資料或瀏覽器卸載網頁時從記憶體中釋出。瀏覽器會另外管理快取和下載記錄。</p>
+<p>本機設定會一直保留，直到您變更或刪除設定，或從 Chrome 中移除本擴充功能。選取「移除」即可刪除自訂的滑塊圖片。在「鍵盤快速鍵」下選取「還原預設值」即可重設快速鍵。切換滑塊樣式不會刪除已儲存的圖片。移除本擴充功能也不會刪除您已儲存或分享的檔案。</p></section>
+<section id="zh-TW-s7" tabindex="-1"><h2><span class="idx" aria-hidden="true">07</span>資料使用限制</h2>
+<p>本擴充功能遵守 Chrome 線上應用程式商店的使用者資料政策，包括其中的有限使用規定。資料僅用於提供本政策所述的功能。本擴充功能不會販售使用者資料，不會將資料用於廣告或分析，也不會將資料傳送給開發人員審閱。</p>
+<p>本擴充功能不會為開發人員蒐集您的姓名、聯絡資訊、位置資訊、登入憑證、私人訊息或瀏覽記錄，也不會追蹤使用者、進行使用者剖析或評估使用者的信用狀況。Instagram 及其媒體服務供應商會依照各自的隱私權政策處理要求。</p></section>
+<section id="zh-TW-s8" tabindex="-1"><h2><span class="idx" aria-hidden="true">08</span>政策變更與聯絡方式</h2>
+<p>如果資料處理方式有所變更，我們會修訂本政策並更新日期。如有隱私權相關問題，請透過 Chrome 線上應用程式商店中 Instagram Video Seek Bar 詳細資料頁面列出的聯絡方式或支援管道與我們聯絡。</p><a class="contact" referrerpolicy="no-referrer" rel="noreferrer" href="https://chromewebstore.google.com/detail/instagram-video-seek-bar/bpdkfpbijbmoijlhpofnfblimiejcchn?hl=zh-TW">在 Chrome 線上應用程式商店查看<svg aria-hidden="true" focusable="false" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></section>
+</div></div><footer class="closing"><p>Instagram Video Seek Bar 是獨立開發的擴充功能。Instagram 和 Meta 均未提供或正式推薦本擴充功能。</p><a class="back" href="#zh-TW">回到頂端<svg aria-hidden="true" focusable="false" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a></footer></article>
+<article lang="de" id="de" data-language="Sprache">
+<h1>Datenschutzerklärung</h1><div class="meta"><span class="version">v1.4.0</span><time datetime="2026-12-31">Aktualisiert am 31. Dezember 2026</time></div>
+<p class="intro">Instagram Video Seek Bar verarbeitet Medien und Einstellungen in Ihrem Browser. Die Erweiterung sendet keine Ihrer Daten an den Entwickler. Beim Laden von Medien können zusätzliche Anfragen an Instagram oder dessen Medienanbieter erforderlich sein.</p>
+<div class="layout"><aside><div class="contents">Auf dieser Seite</div><nav aria-label="Auf dieser Seite"><ol><li><a class="jump" href="#de-s1"><span class="idx" aria-hidden="true">01</span><span>Zugriff auf Daten</span></a></li><li><a class="jump" href="#de-s2"><span class="idx" aria-hidden="true">02</span><span>Vorschau und Netzwerkanfragen</span></a></li><li><a class="jump" href="#de-s3"><span class="idx" aria-hidden="true">03</span><span>Videodownloads</span></a></li><li><a class="jump" href="#de-s4"><span class="idx" aria-hidden="true">04</span><span>Lokale Einstellungen</span></a></li><li><a class="jump" href="#de-s5"><span class="idx" aria-hidden="true">05</span><span>Gespeicherte Dateien und Freigabe</span></a></li><li><a class="jump" href="#de-s6"><span class="idx" aria-hidden="true">06</span><span>Speicherdauer und Löschung</span></a></li><li><a class="jump" href="#de-s7"><span class="idx" aria-hidden="true">07</span><span>Eingeschränkte Datennutzung</span></a></li><li><a class="jump" href="#de-s8"><span class="idx" aria-hidden="true">08</span><span>Änderungen und Kontakt</span></a></li></ol></nav></aside>
+<div class="body"><details><summary>Auf dieser Seite</summary><nav aria-label="Auf dieser Seite"><ol><li><a class="jump" href="#de-s1"><span class="idx" aria-hidden="true">01</span><span>Zugriff auf Daten</span></a></li><li><a class="jump" href="#de-s2"><span class="idx" aria-hidden="true">02</span><span>Vorschau und Netzwerkanfragen</span></a></li><li><a class="jump" href="#de-s3"><span class="idx" aria-hidden="true">03</span><span>Videodownloads</span></a></li><li><a class="jump" href="#de-s4"><span class="idx" aria-hidden="true">04</span><span>Lokale Einstellungen</span></a></li><li><a class="jump" href="#de-s5"><span class="idx" aria-hidden="true">05</span><span>Gespeicherte Dateien und Freigabe</span></a></li><li><a class="jump" href="#de-s6"><span class="idx" aria-hidden="true">06</span><span>Speicherdauer und Löschung</span></a></li><li><a class="jump" href="#de-s7"><span class="idx" aria-hidden="true">07</span><span>Eingeschränkte Datennutzung</span></a></li><li><a class="jump" href="#de-s8"><span class="idx" aria-hidden="true">08</span><span>Änderungen und Kontakt</span></a></li></ol></nav></details>
+<section id="de-s1" tabindex="-1"><h2><span class="idx" aria-hidden="true">01</span>Zugriff auf Daten</h2>
+<p>Die Erweiterung ist auf www.instagram.com aktiv. Sie liest die URL der aktuellen Seite, den Aufbau und die Bedienelemente von Beiträgen sowie Angaben zu Bildern, Videos und Tonspuren aus. Dazu gehören Medien-URLs, Wiedergabeposition und Spieldauer. Mit diesen Informationen kann die Erweiterung Bedienelemente anzeigen, zwischen Beiträgen wechseln, Fotos vergrößern, Vorschaubilder anzeigen und Medien speichern.</p>
+<p>Die Erweiterung prüft auf Instagram, welche Tasten Sie drücken, um Tastenkürzel für die Wiedergabe zu erkennen. Sie speichert die von Ihnen festgelegten Tastenkürzel, führt aber kein Protokoll Ihrer Eingaben.</p>
+<p>Die Berechtigung „<code>storage</code>“ ermöglicht es der Erweiterung, Einstellungen lokal zu speichern. Die mitgelieferten Skripte und Formatvorlagen werden ausschließlich auf <code>https://www.instagram.com/*</code> verwendet. Die Erweiterung lädt keinen Code von externen Servern nach. Sie passt das Layout des Kommentarbereichs an, ohne Ihre Eingaben zu speichern oder an den Entwickler zu übermitteln.</p></section>
+<section id="de-s2" tabindex="-1"><h2><span class="idx" aria-hidden="true">02</span>Vorschau und Netzwerkanfragen</h2>
+<p>Standardmäßig kann die Erweiterung während der Wiedergabe Vorschaubilder vorladen, noch bevor Sie den Mauszeiger über die Wiedergabeleiste bewegen. Videosegmente und Vorschaubilder bleiben vorübergehend im Arbeitsspeicher des Browsers. Um das Vorladen zu deaktivieren, wählen Sie unter „Suchvorschau“ die Option „Nur Zeit“ oder „Aus“.</p>
+<p>Wenn Sie die Vorschau nutzen, ein Foto vergrößern, ein Bild in einem neuen Tab öffnen oder ein Video speichern, kann der Browser Medien von der ursprünglichen Quelle anfordern. Dazu gehören Instagram und die Auslieferungsnetzwerke von Meta (cdninstagram.com und fbcdn.net). Diese Dienste erhalten die angeforderte URL, Ihre IP-Adresse und die üblichen Angaben zur Anfrage.</p></section>
+<section id="de-s3" tabindex="-1"><h2><span class="idx" aria-hidden="true">03</span>Videodownloads</h2>
+<p>Um die passenden Bild- und Tonspuren zuzuordnen, verarbeitet die Erweiterung vorübergehend Medien-URLs, Segmentgrößen, Anfragezeitpunkte und Vergleichswerte im Arbeitsspeicher. Diese Werte berechnet sie aus kurzen Ausschnitten der Video- und Audiodaten. Das kann bereits vor dem Start eines Downloads geschehen, auch wenn die Vorschau deaktiviert ist.</p>
+<p>Erst wenn Sie einen Download anfordern, ruft die Erweiterung die Medien für die zu speichernde Datei ab. Bei Bedarf führt sie Bild und Ton in Ihrem Browser zusammen. Sie sendet keine Dateien an Online-Konvertierungsdienste und speichert weder Medien-URLs noch Videos oder Ihren Wiedergabeverlauf in den Einstellungen der Erweiterung.</p></section>
+<section id="de-s4" tabindex="-1"><h2><span class="idx" aria-hidden="true">04</span>Lokale Einstellungen</h2>
+<p>Die Erweiterung speichert Sprache, Darstellung, Wiedergabeeinstellungen, Tastenkürzel und die Gestaltung des Schiebereglers im lokalen Erweiterungsspeicher des Browsers (<code>chrome.storage.local</code>). Standardmäßig merkt sie sich die zuletzt gewählte Lautstärke und Wiedergabegeschwindigkeit. Sie können beide Optionen einzeln deaktivieren. Der jeweils zuletzt gespeicherte Wert bleibt dabei erhalten.</p>
+<p>Ein ausgewähltes Zeichen oder Emoji wird lokal gespeichert. Wenn Sie ein Bild auswählen, erstellt die Erweiterung in Ihrem Browser eine kleine PNG-Datei und speichert nur diese Kopie. Sie lädt das Bild nicht hoch und synchronisiert die Einstellungen nicht über Ihr Browserkonto.</p></section>
+<section id="de-s5" tabindex="-1"><h2><span class="idx" aria-hidden="true">05</span>Gespeicherte Dateien und Freigabe</h2>
+<p>Gespeicherte Videos und PNG-Einzelbilder verbleiben am gewählten Speicherort oder im Downloadordner des Browsers. Der Dateiname eines Videos kann die Beitrags-ID enthalten, der einer PNG-Datei die Wiedergabeposition.</p>
+<p>Wenn Sie auf einem unterstützten Gerät ein Einzelbild teilen möchten, übergibt die Erweiterung die PNG-Datei an die Teilen-Funktion des Betriebssystems. Die URL des Beitrags wird dabei nicht übermittelt. Für die weitere Verarbeitung der Datei gelten die Datenschutzbestimmungen der gewählten App oder des gewählten Dienstes.</p></section>
+<section id="de-s6" tabindex="-1"><h2><span class="idx" aria-hidden="true">06</span>Speicherdauer und Löschung</h2>
+<p>Temporäre Mediendaten für die Vorschau und den Abgleich werden aus dem Arbeitsspeicher entfernt, wenn die Erweiterung sie verwirft oder der Browser die Seite entlädt. Der Browser verwaltet seinen Cache und den Downloadverlauf separat.</p>
+<p>Lokale Einstellungen bleiben erhalten, bis Sie sie ändern, löschen oder die Erweiterung in Chrome deinstallieren. Mit „Entfernen“ löschen Sie ein eigenes Bild für den Schieberegler. Mit „Zurücksetzen“ im Bereich „Tastenkürzel“ stellen Sie die ursprüngliche Tastenbelegung wieder her. Ein Wechsel der Reglerdarstellung löscht das gespeicherte Bild nicht. Bereits gespeicherte oder geteilte Dateien bleiben nach der Deinstallation erhalten.</p></section>
+<section id="de-s7" tabindex="-1"><h2><span class="idx" aria-hidden="true">07</span>Eingeschränkte Datennutzung</h2>
+<p>Die Erweiterung befolgt die Richtlinie des Chrome Web Store zu Nutzerdaten einschließlich der Vorgaben zur eingeschränkten Nutzung (Limited Use). Sie verwendet Daten ausschließlich für die hier beschriebenen Funktionen. Sie verkauft keine Nutzerdaten, verwendet sie weder für Werbung noch für Analysen und übermittelt sie dem Entwickler nicht zur Einsicht.</p>
+<p>Die Erweiterung erfasst für den Entwickler keine Namen, Kontaktdaten, Standortdaten, Anmeldedaten, Direktnachrichten oder Informationen zum Browserverlauf. Sie verfolgt keine Nutzeraktivitäten, erstellt keine Nutzerprofile und bewertet nicht die Kreditwürdigkeit der Nutzer. Instagram und seine Medienanbieter verarbeiten Anfragen gemäß ihren eigenen Datenschutzbestimmungen.</p></section>
+<section id="de-s8" tabindex="-1"><h2><span class="idx" aria-hidden="true">08</span>Änderungen und Kontakt</h2>
+<p>Bei Änderungen der Datenverarbeitung werden diese Datenschutzerklärung und ihr Aktualisierungsdatum angepasst. Bei Fragen zum Datenschutz nutzen Sie bitte die Kontakt- oder Supportinformationen im Eintrag von Instagram Video Seek Bar im Chrome Web Store.</p><a class="contact" referrerpolicy="no-referrer" rel="noreferrer" href="https://chromewebstore.google.com/detail/instagram-video-seek-bar/bpdkfpbijbmoijlhpofnfblimiejcchn?hl=de">Im Chrome Web Store ansehen<svg aria-hidden="true" focusable="false" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></section>
+</div></div><footer class="closing"><p>Instagram Video Seek Bar ist eine unabhängige Erweiterung. Weder Instagram noch Meta bieten sie an oder empfehlen sie.</p><a class="back" href="#de">Nach oben<svg aria-hidden="true" focusable="false" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a></footer></article>
+<article lang="es" id="es" data-language="Idioma">
+<h1>Política de privacidad</h1><div class="meta"><span class="version">v1.4.0</span><time datetime="2026-12-31">Actualizada el 31 de diciembre de 2026</time></div>
+<p class="intro">Instagram Video Seek Bar procesa el contenido multimedia y la configuración en tu navegador. La extensión no envía tus datos al desarrollador. Para cargar el contenido, el navegador puede tener que enviar solicitudes adicionales a Instagram o a sus proveedores de contenido multimedia.</p>
+<div class="layout"><aside><div class="contents">En esta página</div><nav aria-label="En esta página"><ol><li><a class="jump" href="#es-s1"><span class="idx" aria-hidden="true">01</span><span>A qué información accede la extensión</span></a></li><li><a class="jump" href="#es-s2"><span class="idx" aria-hidden="true">02</span><span>Vistas previas y solicitudes de red</span></a></li><li><a class="jump" href="#es-s3"><span class="idx" aria-hidden="true">03</span><span>Descarga de vídeos</span></a></li><li><a class="jump" href="#es-s4"><span class="idx" aria-hidden="true">04</span><span>Configuración local</span></a></li><li><a class="jump" href="#es-s5"><span class="idx" aria-hidden="true">05</span><span>Archivos guardados y compartidos</span></a></li><li><a class="jump" href="#es-s6"><span class="idx" aria-hidden="true">06</span><span>Conservación y eliminación</span></a></li><li><a class="jump" href="#es-s7"><span class="idx" aria-hidden="true">07</span><span>Uso limitado</span></a></li><li><a class="jump" href="#es-s8"><span class="idx" aria-hidden="true">08</span><span>Cambios y contacto</span></a></li></ol></nav></aside>
+<div class="body"><details><summary>En esta página</summary><nav aria-label="En esta página"><ol><li><a class="jump" href="#es-s1"><span class="idx" aria-hidden="true">01</span><span>A qué información accede la extensión</span></a></li><li><a class="jump" href="#es-s2"><span class="idx" aria-hidden="true">02</span><span>Vistas previas y solicitudes de red</span></a></li><li><a class="jump" href="#es-s3"><span class="idx" aria-hidden="true">03</span><span>Descarga de vídeos</span></a></li><li><a class="jump" href="#es-s4"><span class="idx" aria-hidden="true">04</span><span>Configuración local</span></a></li><li><a class="jump" href="#es-s5"><span class="idx" aria-hidden="true">05</span><span>Archivos guardados y compartidos</span></a></li><li><a class="jump" href="#es-s6"><span class="idx" aria-hidden="true">06</span><span>Conservación y eliminación</span></a></li><li><a class="jump" href="#es-s7"><span class="idx" aria-hidden="true">07</span><span>Uso limitado</span></a></li><li><a class="jump" href="#es-s8"><span class="idx" aria-hidden="true">08</span><span>Cambios y contacto</span></a></li></ol></nav></details>
+<section id="es-s1" tabindex="-1"><h2><span class="idx" aria-hidden="true">01</span>A qué información accede la extensión</h2>
+<p>La extensión funciona en www.instagram.com. Lee la URL de la página actual, la estructura y los controles de las publicaciones y los datos de las imágenes, los vídeos y el audio, como las URL de los archivos, la posición de reproducción y la duración. Usa esta información para mostrar los controles, navegar entre publicaciones, ampliar fotos, previsualizar fotogramas y guardar contenido multimedia.</p>
+<p>La extensión comprueba qué teclas pulsas en Instagram para reconocer los atajos de reproducción. Guarda los atajos que configuras, pero no registra lo que escribes.</p>
+<p>El permiso de almacenamiento permite que la extensión guarde la configuración en el dispositivo. Los scripts y las hojas de estilo incluidos en la extensión solo se aplican a <code>https://www.instagram.com/*</code> y la extensión no carga código remoto. Ajusta la disposición de los comentarios sin guardar lo que escribes ni enviárselo al desarrollador.</p></section>
+<section id="es-s2" tabindex="-1"><h2><span class="idx" aria-hidden="true">02</span>Vistas previas y solicitudes de red</h2>
+<p>De forma predeterminada, la extensión puede precargar fotogramas durante la reproducción, incluso antes de que pases el puntero por la barra de progreso. Conserva temporalmente fragmentos de vídeo e imágenes de vista previa en la memoria del navegador. Para detener la precarga, selecciona «Solo tiempo» o «Desactivado» en «Vista previa al buscar».</p>
+<p>Al mostrar vistas previas, ampliar fotos, abrir una imagen en otra pestaña o guardar un vídeo, el navegador puede solicitar contenido a la fuente original, incluidas las redes de distribución de Instagram y Meta (cdninstagram.com y fbcdn.net). Estos servicios reciben la URL solicitada, tu dirección IP y los datos habituales de la solicitud.</p></section>
+<section id="es-s3" tabindex="-1"><h2><span class="idx" aria-hidden="true">03</span>Descarga de vídeos</h2>
+<p>Para identificar las pistas de vídeo y audio que van juntas, la extensión procesa temporalmente en memoria las URL del contenido, el tamaño de los fragmentos, el momento de cada solicitud y valores calculados a partir de pequeñas muestras de vídeo y audio. Esto puede ocurrir antes de que pulses «Descargar vídeo», incluso si has desactivado las vistas previas.</p>
+<p>La extensión solo obtiene el contenido necesario para crear el archivo cuando solicitas la descarga. Si hace falta, combina el vídeo y el audio en tu navegador. No envía archivos a servicios de conversión en línea ni guarda las URL del contenido, los vídeos o el historial de visualización en la configuración de la extensión.</p></section>
+<section id="es-s4" tabindex="-1"><h2><span class="idx" aria-hidden="true">04</span>Configuración local</h2>
+<p>La extensión usa el almacenamiento local del navegador para extensiones (<code>chrome.storage.local</code>) para guardar el idioma, la apariencia, las preferencias del reproductor, los atajos de teclado y el control deslizante elegido para la barra de progreso. De forma predeterminada, recuerda el último volumen y la última velocidad de reproducción. Puedes desactivar cada opción por separado. Al hacerlo, se conserva el último valor guardado.</p>
+<p>Si eliges un carácter o un emoji, se guarda localmente. Si eliges una imagen, la extensión crea una copia pequeña en formato PNG en tu navegador y guarda únicamente esa copia. No sube la imagen a ningún servidor ni sincroniza estos ajustes a través de tu cuenta del navegador.</p></section>
+<section id="es-s5" tabindex="-1"><h2><span class="idx" aria-hidden="true">05</span>Archivos guardados y compartidos</h2>
+<p>Los vídeos y los fotogramas en formato PNG que guardas permanecen en la ubicación que elijas o en la carpeta de descargas del navegador. El nombre de un vídeo puede incluir el identificador de la publicación. El nombre de un archivo PNG puede incluir el tiempo de reproducción.</p>
+<p>En dispositivos compatibles, si decides compartir un fotograma, la extensión pasa el archivo PNG al menú de uso compartido del sistema. No incluye la URL de la publicación. La aplicación o el servicio que elijas trata el archivo según su propia política de privacidad.</p></section>
+<section id="es-s6" tabindex="-1"><h2><span class="idx" aria-hidden="true">06</span>Conservación y eliminación</h2>
+<p>Los datos multimedia temporales que se usan para las vistas previas y la identificación de pistas se liberan de la memoria al borrarlos o cuando el navegador deja de tener cargada la página. El navegador gestiona por separado la caché y el historial de descargas.</p>
+<p>Los ajustes locales se conservan hasta que los cambies o los borres, o hasta que desinstales la extensión de Chrome. Usa «Quitar» para borrar la imagen personalizada del control deslizante y «Restablecer» en la sección de atajos para recuperar las asignaciones de teclas predeterminadas. Cambiar el estilo del control deslizante no borra la imagen guardada. Al desinstalar la extensión, se conservan los archivos que hayas guardado o compartido.</p></section>
+<section id="es-s7" tabindex="-1"><h2><span class="idx" aria-hidden="true">07</span>Uso limitado</h2>
+<p>La extensión cumple la política de datos de usuario de Chrome Web Store, incluidos los requisitos de uso limitado. Solo utiliza los datos para ofrecer las funciones descritas aquí. No vende los datos de los usuarios, no los usa con fines publicitarios o de análisis ni los envía al desarrollador para su revisión.</p>
+<p>La extensión no recopila para el desarrollador nombres, datos de contacto, información sobre la ubicación, credenciales de acceso, mensajes directos ni el historial de navegación. No rastrea a los usuarios, no crea perfiles de ellos ni evalúa su solvencia crediticia. Instagram y sus proveedores de contenido multimedia gestionan las solicitudes según sus propias políticas de privacidad.</p></section>
+<section id="es-s8" tabindex="-1"><h2><span class="idx" aria-hidden="true">08</span>Cambios y contacto</h2>
+<p>Si cambia la forma en que se tratan los datos, se actualizarán esta política y su fecha de revisión. Si tienes preguntas sobre privacidad, consulta los datos de contacto o asistencia de la ficha de Instagram Video Seek Bar en Chrome Web Store.</p><a class="contact" referrerpolicy="no-referrer" rel="noreferrer" href="https://chromewebstore.google.com/detail/instagram-video-seek-bar/bpdkfpbijbmoijlhpofnfblimiejcchn?hl=es">Ver ficha en Chrome Web Store<svg aria-hidden="true" focusable="false" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></section>
+</div></div><footer class="closing"><p>Instagram Video Seek Bar es una extensión independiente. Ni Instagram ni Meta la ofrecen ni la respaldan.</p><a class="back" href="#es">Volver arriba<svg aria-hidden="true" focusable="false" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a></footer></article>
+<article lang="fr" id="fr" data-language="Langue">
+<h1>Politique de confidentialité</h1><div class="meta"><span class="version">v1.4.0</span><time datetime="2026-12-31">Mise à jour le 31 décembre 2026</time></div>
+<p class="intro">Instagram Video Seek Bar traite les contenus multimédias et les paramètres dans votre navigateur. L’extension ne transmet pas vos données au développeur. Le chargement des contenus peut nécessiter des requêtes supplémentaires auprès d’Instagram ou de ses fournisseurs de contenus multimédias.</p>
+<div class="layout"><aside><div class="contents">Sur cette page</div><nav aria-label="Sur cette page"><ol><li><a class="jump" href="#fr-s1"><span class="idx" aria-hidden="true">01</span><span>Données auxquelles l’extension accède</span></a></li><li><a class="jump" href="#fr-s2"><span class="idx" aria-hidden="true">02</span><span>Aperçus et requêtes réseau</span></a></li><li><a class="jump" href="#fr-s3"><span class="idx" aria-hidden="true">03</span><span>Téléchargement de vidéos</span></a></li><li><a class="jump" href="#fr-s4"><span class="idx" aria-hidden="true">04</span><span>Paramètres locaux</span></a></li><li><a class="jump" href="#fr-s5"><span class="idx" aria-hidden="true">05</span><span>Fichiers enregistrés et partage</span></a></li><li><a class="jump" href="#fr-s6"><span class="idx" aria-hidden="true">06</span><span>Conservation et suppression</span></a></li><li><a class="jump" href="#fr-s7"><span class="idx" aria-hidden="true">07</span><span>Utilisation limitée</span></a></li><li><a class="jump" href="#fr-s8"><span class="idx" aria-hidden="true">08</span><span>Modifications et contact</span></a></li></ol></nav></aside>
+<div class="body"><details><summary>Sur cette page</summary><nav aria-label="Sur cette page"><ol><li><a class="jump" href="#fr-s1"><span class="idx" aria-hidden="true">01</span><span>Données auxquelles l’extension accède</span></a></li><li><a class="jump" href="#fr-s2"><span class="idx" aria-hidden="true">02</span><span>Aperçus et requêtes réseau</span></a></li><li><a class="jump" href="#fr-s3"><span class="idx" aria-hidden="true">03</span><span>Téléchargement de vidéos</span></a></li><li><a class="jump" href="#fr-s4"><span class="idx" aria-hidden="true">04</span><span>Paramètres locaux</span></a></li><li><a class="jump" href="#fr-s5"><span class="idx" aria-hidden="true">05</span><span>Fichiers enregistrés et partage</span></a></li><li><a class="jump" href="#fr-s6"><span class="idx" aria-hidden="true">06</span><span>Conservation et suppression</span></a></li><li><a class="jump" href="#fr-s7"><span class="idx" aria-hidden="true">07</span><span>Utilisation limitée</span></a></li><li><a class="jump" href="#fr-s8"><span class="idx" aria-hidden="true">08</span><span>Modifications et contact</span></a></li></ol></nav></details>
+<section id="fr-s1" tabindex="-1"><h2><span class="idx" aria-hidden="true">01</span>Données auxquelles l’extension accède</h2>
+<p>L’extension fonctionne sur www.instagram.com. Elle lit l’URL de la page en cours, repère la disposition et les commandes des publications et consulte des informations sur les images, les vidéos et les pistes audio, notamment leurs URL, la position de lecture et la durée. Ces informations lui permettent d’afficher les commandes, de passer d’une publication à l’autre, d’agrandir les photos, de présenter des aperçus et d’enregistrer des contenus.</p>
+<p>L’extension détecte les touches utilisées sur Instagram pour reconnaître les raccourcis de lecture. Elle enregistre les raccourcis que vous définissez, mais ne conserve aucun historique de vos frappes.</p>
+<p>L’autorisation « <code>storage</code> » permet à l’extension d’enregistrer les paramètres localement. L’extension utilise les scripts et les feuilles de style qui l’accompagnent uniquement sur <code>https://www.instagram.com/*</code> et ne charge aucun code à distance. Elle adapte la présentation des commentaires sans enregistrer ce que vous saisissez ni le transmettre au développeur.</p></section>
+<section id="fr-s2" tabindex="-1"><h2><span class="idx" aria-hidden="true">02</span>Aperçus et requêtes réseau</h2>
+<p>Par défaut, l’extension peut précharger des aperçus pendant la lecture, avant même que vous ne survoliez la barre de lecture. Elle conserve temporairement des segments vidéo et des images d’aperçu dans la mémoire du navigateur. Pour arrêter le préchargement, choisissez « Heure uniquement » ou « Désactivé » dans « Aperçu lors de la recherche ».</p>
+<p>L’affichage d’un aperçu, l’agrandissement d’une photo, l’ouverture d’une image dans un nouvel onglet et l’enregistrement d’une vidéo peuvent amener le navigateur à demander le contenu à sa source d’origine, notamment à Instagram et aux réseaux de diffusion de Meta (cdninstagram.com et fbcdn.net). Ces services reçoivent l’URL demandée, votre adresse IP et les informations habituellement transmises avec la requête.</p></section>
+<section id="fr-s3" tabindex="-1"><h2><span class="idx" aria-hidden="true">03</span>Téléchargement de vidéos</h2>
+<p>Pour associer les bonnes pistes vidéo et audio, l’extension traite temporairement en mémoire les URL des contenus, la taille des segments, l’heure des requêtes et des valeurs de comparaison calculées à partir de courts extraits vidéo et audio. Ce traitement peut avoir lieu avant que vous ne demandiez un téléchargement, même si les aperçus sont désactivés.</p>
+<p>L’extension ne récupère les données destinées au fichier à enregistrer que lorsque vous demandez le téléchargement. Si nécessaire, elle réunit les pistes vidéo et audio dans votre navigateur. Elle n’envoie aucun fichier à un service de conversion en ligne et ne conserve ni les URL des contenus, ni les vidéos, ni votre historique de visionnage dans ses paramètres.</p></section>
+<section id="fr-s4" tabindex="-1"><h2><span class="idx" aria-hidden="true">04</span>Paramètres locaux</h2>
+<p>L’extension utilise l’espace de stockage local réservé aux extensions par le navigateur (<code>chrome.storage.local</code>) pour conserver la langue, les réglages d’affichage et de lecture, les raccourcis clavier et l’apparence du curseur de la barre de lecture. Par défaut, elle mémorise le dernier volume et la dernière vitesse de lecture utilisés. Vous pouvez désactiver chaque option séparément. La désactivation ne supprime pas la dernière valeur enregistrée.</p>
+<p>Si vous choisissez un caractère ou un emoji, l’extension l’enregistre localement. Si vous choisissez une image, elle en crée une petite copie au format PNG dans votre navigateur et n’enregistre que cette copie. Elle ne téléverse pas l’image et ne synchronise pas ces paramètres via votre compte de navigateur.</p></section>
+<section id="fr-s5" tabindex="-1"><h2><span class="idx" aria-hidden="true">05</span>Fichiers enregistrés et partage</h2>
+<p>Les vidéos et les images PNG que vous enregistrez restent à l’emplacement choisi ou dans le dossier de téléchargement du navigateur. Le nom du fichier vidéo peut contenir l’identifiant de la publication. Celui du fichier PNG peut indiquer la position de lecture.</p>
+<p>Sur les appareils compatibles, si vous choisissez de partager une image extraite d’une vidéo, l’extension transmet le fichier PNG au menu de partage du système, sans y joindre l’URL de la publication. L’application ou le service que vous sélectionnez traite le fichier selon sa propre politique de confidentialité.</p></section>
+<section id="fr-s6" tabindex="-1"><h2><span class="idx" aria-hidden="true">06</span>Conservation et suppression</h2>
+<p>La mémoire occupée par les données multimédias temporaires servant aux aperçus et à l’association des pistes est libérée lorsque l’extension efface ces données ou que le navigateur décharge la page. Le navigateur gère séparément son cache et son historique de téléchargement.</p>
+<p>Les paramètres locaux sont conservés jusqu’à ce que vous les modifiiez, les supprimiez ou désinstalliez l’extension dans Chrome. Sélectionnez « Retirer » pour supprimer l’image personnalisée du curseur et « Réinitialiser » dans la section « Raccourcis clavier » pour rétablir les raccourcis par défaut. Changer le style du curseur ne supprime pas l’image enregistrée. La désinstallation ne supprime pas les fichiers que vous avez enregistrés ou partagés.</p></section>
+<section id="fr-s7" tabindex="-1"><h2><span class="idx" aria-hidden="true">07</span>Utilisation limitée</h2>
+<p>L’extension respecte les règles du Chrome Web Store relatives aux données des utilisateurs, y compris les exigences d’utilisation limitée (Limited Use). Elle utilise les données uniquement pour fournir les fonctionnalités décrites ici. Elle ne vend pas les données des utilisateurs, ne les utilise pas à des fins publicitaires ou d’analyse et ne les transmet pas au développeur pour examen.</p>
+<p>L’extension ne collecte pour le compte du développeur ni noms, ni coordonnées, ni données de localisation, ni identifiants de connexion, ni messages privés, ni historique de navigation. Elle ne suit pas l’activité des utilisateurs, ne crée pas de profils et n’évalue pas leur solvabilité. Instagram et ses fournisseurs de contenus multimédias traitent les requêtes selon leurs propres politiques de confidentialité.</p></section>
+<section id="fr-s8" tabindex="-1"><h2><span class="idx" aria-hidden="true">08</span>Modifications et contact</h2>
+<p>Si les pratiques de traitement des données changent, cette politique et sa date de mise à jour seront révisées. Pour toute question sur la confidentialité, utilisez les coordonnées ou les moyens d’assistance indiqués sur la fiche d’Instagram Video Seek Bar dans le Chrome Web Store.</p><a class="contact" referrerpolicy="no-referrer" rel="noreferrer" href="https://chromewebstore.google.com/detail/instagram-video-seek-bar/bpdkfpbijbmoijlhpofnfblimiejcchn?hl=fr">Voir la fiche sur le Chrome Web Store<svg aria-hidden="true" focusable="false" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></section>
+</div></div><footer class="closing"><p>Instagram Video Seek Bar est une extension indépendante. Elle n’est ni fournie ni recommandée par Instagram ou Meta.</p><a class="back" href="#fr">Haut de page<svg aria-hidden="true" focusable="false" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a></footer></article>
+<article lang="pt-BR" id="pt-BR" data-language="Idioma">
+<h1>Política de privacidade</h1><div class="meta"><span class="version">v1.4.0</span><time datetime="2026-12-31">Atualizada em 31 de dezembro de 2026</time></div>
+<p class="intro">O Instagram Video Seek Bar processa o conteúdo de mídia e as configurações no seu navegador. A extensão não envia seus dados ao desenvolvedor. Para carregar o conteúdo, o navegador pode precisar fazer solicitações adicionais ao Instagram ou aos provedores de mídia da plataforma.</p>
+<div class="layout"><aside><div class="contents">Nesta página</div><nav aria-label="Nesta página"><ol><li><a class="jump" href="#pt-BR-s1"><span class="idx" aria-hidden="true">01</span><span>O que a extensão acessa</span></a></li><li><a class="jump" href="#pt-BR-s2"><span class="idx" aria-hidden="true">02</span><span>Prévias e solicitações de rede</span></a></li><li><a class="jump" href="#pt-BR-s3"><span class="idx" aria-hidden="true">03</span><span>Download de vídeos</span></a></li><li><a class="jump" href="#pt-BR-s4"><span class="idx" aria-hidden="true">04</span><span>Configurações locais</span></a></li><li><a class="jump" href="#pt-BR-s5"><span class="idx" aria-hidden="true">05</span><span>Arquivos salvos e compartilhamento</span></a></li><li><a class="jump" href="#pt-BR-s6"><span class="idx" aria-hidden="true">06</span><span>Retenção e exclusão</span></a></li><li><a class="jump" href="#pt-BR-s7"><span class="idx" aria-hidden="true">07</span><span>Uso limitado</span></a></li><li><a class="jump" href="#pt-BR-s8"><span class="idx" aria-hidden="true">08</span><span>Alterações e contato</span></a></li></ol></nav></aside>
+<div class="body"><details><summary>Nesta página</summary><nav aria-label="Nesta página"><ol><li><a class="jump" href="#pt-BR-s1"><span class="idx" aria-hidden="true">01</span><span>O que a extensão acessa</span></a></li><li><a class="jump" href="#pt-BR-s2"><span class="idx" aria-hidden="true">02</span><span>Prévias e solicitações de rede</span></a></li><li><a class="jump" href="#pt-BR-s3"><span class="idx" aria-hidden="true">03</span><span>Download de vídeos</span></a></li><li><a class="jump" href="#pt-BR-s4"><span class="idx" aria-hidden="true">04</span><span>Configurações locais</span></a></li><li><a class="jump" href="#pt-BR-s5"><span class="idx" aria-hidden="true">05</span><span>Arquivos salvos e compartilhamento</span></a></li><li><a class="jump" href="#pt-BR-s6"><span class="idx" aria-hidden="true">06</span><span>Retenção e exclusão</span></a></li><li><a class="jump" href="#pt-BR-s7"><span class="idx" aria-hidden="true">07</span><span>Uso limitado</span></a></li><li><a class="jump" href="#pt-BR-s8"><span class="idx" aria-hidden="true">08</span><span>Alterações e contato</span></a></li></ol></nav></details>
+<section id="pt-BR-s1" tabindex="-1"><h2><span class="idx" aria-hidden="true">01</span>O que a extensão acessa</h2>
+<p>A extensão funciona em www.instagram.com. Ela lê o URL da página atual, a estrutura e os controles das publicações e informações sobre imagens, vídeos e áudio, como os URLs dos arquivos, a posição de reprodução e a duração. A extensão usa essas informações para exibir controles, navegar entre publicações, ampliar fotos, mostrar prévias de quadros e salvar conteúdo de mídia.</p>
+<p>A extensão verifica quais teclas você pressiona no Instagram para reconhecer os atalhos de reprodução. Ela salva os atalhos que você configura, mas não mantém um registro do que você digita.</p>
+<p>A permissão de armazenamento permite que a extensão salve as configurações no dispositivo. A extensão executa os scripts e aplica as folhas de estilo incluídos na instalação apenas em <code>https://www.instagram.com/*</code> e não carrega código remoto. Ela ajusta a disposição dos comentários sem salvar o que você digita nem enviar esse conteúdo ao desenvolvedor.</p></section>
+<section id="pt-BR-s2" tabindex="-1"><h2><span class="idx" aria-hidden="true">02</span>Prévias e solicitações de rede</h2>
+<p>Por padrão, a extensão pode pré-carregar quadros durante a reprodução, antes mesmo de você passar o ponteiro sobre a barra de progresso. Ela mantém temporariamente trechos de vídeo e imagens de prévia na memória do navegador. Para interromper o pré-carregamento, selecione “Somente tempo” ou “Desativado” em “Prévia ao buscar”.</p>
+<p>Ao exibir prévias, ampliar fotos, abrir uma imagem em uma nova guia ou salvar um vídeo, o navegador pode solicitar o conteúdo à fonte original, incluindo as redes de distribuição do Instagram e da Meta (cdninstagram.com e fbcdn.net). Esses serviços recebem o URL solicitado, seu endereço IP e as informações padrão da solicitação.</p></section>
+<section id="pt-BR-s3" tabindex="-1"><h2><span class="idx" aria-hidden="true">03</span>Download de vídeos</h2>
+<p>Para identificar as faixas de vídeo e áudio correspondentes, a extensão processa temporariamente na memória os URLs de mídia, os tamanhos dos segmentos, os horários das solicitações e os valores calculados com base em pequenas amostras de vídeo e áudio. Isso pode acontecer antes de você selecionar “Baixar vídeo”, mesmo com as prévias desativadas.</p>
+<p>A extensão só busca o conteúdo para criar o arquivo quando você solicita o download. Se necessário, ela combina o vídeo e o áudio no seu navegador. A extensão não envia arquivos a serviços de conversão on-line nem salva URLs de mídia, vídeos ou o histórico de visualização nas configurações da extensão.</p></section>
+<section id="pt-BR-s4" tabindex="-1"><h2><span class="idx" aria-hidden="true">04</span>Configurações locais</h2>
+<p>A extensão usa o armazenamento local do navegador destinado a extensões (<code>chrome.storage.local</code>) para salvar o idioma, a aparência, as preferências do reprodutor, os atalhos de teclado e o marcador escolhido para a barra de progresso. Por padrão, ela lembra o último volume e a última velocidade de reprodução. Você pode desativar cada opção separadamente. Desativar uma opção não apaga o último valor salvo.</p>
+<p>Se você escolher um caractere ou emoji, ele será salvo localmente. Se escolher uma imagem, a extensão criará uma cópia pequena em formato PNG no navegador e salvará apenas essa cópia. Ela não envia a imagem a servidores nem sincroniza essas configurações pela sua conta do navegador.</p></section>
+<section id="pt-BR-s5" tabindex="-1"><h2><span class="idx" aria-hidden="true">05</span>Arquivos salvos e compartilhamento</h2>
+<p>Os vídeos e quadros em PNG que você salva permanecem no local escolhido ou na pasta de downloads do navegador. O nome do vídeo pode incluir o identificador da publicação. O nome do arquivo PNG pode incluir o tempo de reprodução.</p>
+<p>Em dispositivos compatíveis, se você optar por compartilhar um quadro, a extensão encaminhará o arquivo PNG ao menu de compartilhamento do sistema. O URL da publicação não é incluído. O aplicativo ou serviço escolhido trata o arquivo de acordo com a própria política de privacidade.</p></section>
+<section id="pt-BR-s6" tabindex="-1"><h2><span class="idx" aria-hidden="true">06</span>Retenção e exclusão</h2>
+<p>Os dados temporários de mídia usados para as prévias e a identificação das faixas são liberados da memória quando são apagados ou quando o navegador descarrega a página. O navegador gerencia o cache e o histórico de downloads separadamente.</p>
+<p>As configurações locais são mantidas até que você as altere ou exclua, ou até que desinstale a extensão do Chrome. Use “Remover” para excluir a imagem personalizada do marcador e “Restaurar padrões” na seção de atalhos para recuperar as teclas originais. Mudar o estilo do marcador não apaga a imagem salva. Desinstalar a extensão não exclui os arquivos que você salvou ou compartilhou.</p></section>
+<section id="pt-BR-s7" tabindex="-1"><h2><span class="idx" aria-hidden="true">07</span>Uso limitado</h2>
+<p>A extensão segue a Política de Dados do Usuário da Chrome Web Store, incluindo os requisitos de uso limitado. Ela usa os dados apenas para oferecer as funções descritas aqui. Não vende dados dos usuários, não os usa para publicidade ou análise nem os envia ao desenvolvedor para revisão.</p>
+<p>A extensão não coleta nomes, dados de contato, localização, credenciais de acesso, mensagens diretas nem histórico de navegação para o desenvolvedor. Ela não rastreia usuários, não cria perfis de usuários nem avalia sua capacidade de crédito. O Instagram e seus provedores de mídia tratam as solicitações de acordo com as próprias políticas de privacidade.</p></section>
+<section id="pt-BR-s8" tabindex="-1"><h2><span class="idx" aria-hidden="true">08</span>Alterações e contato</h2>
+<p>Se as práticas de tratamento de dados mudarem, esta política e sua data de atualização serão revistas. Se você tiver dúvidas sobre privacidade, consulte as informações de contato ou suporte na página do Instagram Video Seek Bar na Chrome Web Store.</p><a class="contact" referrerpolicy="no-referrer" rel="noreferrer" href="https://chromewebstore.google.com/detail/instagram-video-seek-bar/bpdkfpbijbmoijlhpofnfblimiejcchn?hl=pt-BR">Ver na Chrome Web Store<svg aria-hidden="true" focusable="false" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></section>
+</div></div><footer class="closing"><p>O Instagram Video Seek Bar é uma extensão independente. Não é fornecida nem endossada pelo Instagram ou pela Meta.</p><a class="back" href="#pt-BR">Voltar ao topo<svg aria-hidden="true" focusable="false" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a></footer></article>
+<article lang="id" id="id" data-language="Bahasa">
+<h1>Kebijakan Privasi</h1><div class="meta"><span class="version">v1.4.0</span><time datetime="2026-12-31">Diperbarui pada 31 Desember 2026</time></div>
+<p class="intro">Instagram Video Seek Bar memproses media dan menyimpan pengaturan di browser Anda. Ekstensi ini tidak mengirimkan data Anda kepada pengembang. Saat memuat media, browser mungkin perlu mengirim permintaan tambahan ke Instagram atau penyedia medianya.</p>
+<div class="layout"><aside><div class="contents">Daftar isi</div><nav aria-label="Daftar isi"><ol><li><a class="jump" href="#id-s1"><span class="idx" aria-hidden="true">01</span><span>Data yang diakses dan tujuannya</span></a></li><li><a class="jump" href="#id-s2"><span class="idx" aria-hidden="true">02</span><span>Pratinjau dan permintaan jaringan</span></a></li><li><a class="jump" href="#id-s3"><span class="idx" aria-hidden="true">03</span><span>Unduhan video</span></a></li><li><a class="jump" href="#id-s4"><span class="idx" aria-hidden="true">04</span><span>Pengaturan lokal</span></a></li><li><a class="jump" href="#id-s5"><span class="idx" aria-hidden="true">05</span><span>File yang disimpan dan dibagikan</span></a></li><li><a class="jump" href="#id-s6"><span class="idx" aria-hidden="true">06</span><span>Penyimpanan dan penghapusan</span></a></li><li><a class="jump" href="#id-s7"><span class="idx" aria-hidden="true">07</span><span>Penggunaan terbatas</span></a></li><li><a class="jump" href="#id-s8"><span class="idx" aria-hidden="true">08</span><span>Perubahan dan kontak</span></a></li></ol></nav></aside>
+<div class="body"><details><summary>Daftar isi</summary><nav aria-label="Daftar isi"><ol><li><a class="jump" href="#id-s1"><span class="idx" aria-hidden="true">01</span><span>Data yang diakses dan tujuannya</span></a></li><li><a class="jump" href="#id-s2"><span class="idx" aria-hidden="true">02</span><span>Pratinjau dan permintaan jaringan</span></a></li><li><a class="jump" href="#id-s3"><span class="idx" aria-hidden="true">03</span><span>Unduhan video</span></a></li><li><a class="jump" href="#id-s4"><span class="idx" aria-hidden="true">04</span><span>Pengaturan lokal</span></a></li><li><a class="jump" href="#id-s5"><span class="idx" aria-hidden="true">05</span><span>File yang disimpan dan dibagikan</span></a></li><li><a class="jump" href="#id-s6"><span class="idx" aria-hidden="true">06</span><span>Penyimpanan dan penghapusan</span></a></li><li><a class="jump" href="#id-s7"><span class="idx" aria-hidden="true">07</span><span>Penggunaan terbatas</span></a></li><li><a class="jump" href="#id-s8"><span class="idx" aria-hidden="true">08</span><span>Perubahan dan kontak</span></a></li></ol></nav></details>
+<section id="id-s1" tabindex="-1"><h2><span class="idx" aria-hidden="true">01</span>Data yang diakses dan tujuannya</h2>
+<p>Ekstensi ini berjalan di www.instagram.com. Ekstensi membaca URL halaman yang sedang dibuka, tata letak dan kontrol postingan, serta informasi gambar, video, dan audio, termasuk URL media, posisi pemutaran, dan durasi. Informasi ini digunakan untuk menampilkan kontrol, berpindah antarpostingan, memperbesar foto, menampilkan pratinjau, dan menyimpan media.</p>
+<p>Ekstensi memeriksa tombol yang Anda tekan di Instagram untuk mengenali pintasan pemutaran. Ekstensi menyimpan kombinasi tombol yang Anda tetapkan sebagai pintasan, tetapi tidak mencatat riwayat pengetikan Anda.</p>
+<p>Izin <code>storage</code> digunakan untuk menyimpan pengaturan secara lokal. Ekstensi hanya menjalankan skrip dan menerapkan gaya bawaannya di <code>https://www.instagram.com/*</code> dan tidak memuat kode dari server eksternal. Saat menyesuaikan tata letak komentar, ekstensi tidak menyimpan teks yang Anda ketik atau mengirimkannya kepada pengembang.</p></section>
+<section id="id-s2" tabindex="-1"><h2><span class="idx" aria-hidden="true">02</span>Pratinjau dan permintaan jaringan</h2>
+<p>Secara default, ekstensi dapat memuat cuplikan gambar saat video diputar, bahkan sebelum Anda mengarahkan kursor ke bilah progres. Potongan video dan gambar pratinjau disimpan sementara di memori browser. Untuk menghentikan pemuatan awal ini, pilih “Waktu saja” atau “Nonaktif” di bagian “Pratinjau pencarian”.</p>
+<p>Saat Anda melihat pratinjau, memperbesar foto, membuka gambar di tab baru, atau menyimpan video, browser dapat meminta media dari sumber aslinya, termasuk Instagram dan jaringan distribusi konten Meta (cdninstagram.com dan fbcdn.net). Penyedia layanan tersebut menerima URL yang diminta, alamat IP Anda, dan informasi standar yang menyertai permintaan.</p></section>
+<section id="id-s3" tabindex="-1"><h2><span class="idx" aria-hidden="true">03</span>Unduhan video</h2>
+<p>Untuk mencocokkan video dengan audio yang tepat, ekstensi memproses URL media, ukuran segmen, waktu permintaan, serta nilai yang dihitung dari sampel kecil video dan audio. Pemrosesan sementara di memori ini dapat berlangsung sebelum Anda menekan tombol unduh, meskipun pratinjau dinonaktifkan.</p>
+<p>Ekstensi baru mengambil media untuk file yang akan disimpan setelah Anda meminta unduhan. Jika perlu, video dan audio digabungkan di browser Anda. Ekstensi tidak mengirim file ke layanan konversi daring dan tidak menyimpan URL media, video, atau riwayat tontonan di pengaturan ekstensi.</p></section>
+<section id="id-s4" tabindex="-1"><h2><span class="idx" aria-hidden="true">04</span>Pengaturan lokal</h2>
+<p>Ekstensi menyimpan bahasa, tampilan, preferensi pemutar, pintasan keyboard, dan pengaturan penanda bilah progres di penyimpanan lokal ekstensi dalam browser (<code>chrome.storage.local</code>). Secara default, ekstensi mengingat volume dan kecepatan pemutaran terakhir. Anda dapat menonaktifkan setiap opsi secara terpisah. Menonaktifkan opsi tidak menghapus nilai terakhir yang tersimpan.</p>
+<p>Jika Anda memilih karakter atau emoji, pilihan tersebut disimpan secara lokal. Jika Anda memilih gambar, ekstensi membuat salinan PNG berukuran kecil di browser dan hanya menyimpan salinan itu. Ekstensi tidak mengunggah gambar atau menyinkronkan pengaturan melalui akun browser Anda.</p></section>
+<section id="id-s5" tabindex="-1"><h2><span class="idx" aria-hidden="true">05</span>File yang disimpan dan dibagikan</h2>
+<p>Video dan cuplikan gambar PNG yang Anda simpan tetap berada di lokasi pilihan Anda atau folder unduhan browser. Nama file video dapat memuat ID postingan. Nama file PNG dapat memuat posisi waktu dalam video.</p>
+<p>Pada perangkat yang mendukung fitur berbagi, ekstensi hanya meneruskan file PNG ke menu berbagi perangkat saat Anda memilih untuk membagikan cuplikan gambar. URL postingan tidak disertakan. Aplikasi atau layanan yang Anda pilih menangani file sesuai dengan kebijakan privasinya sendiri.</p></section>
+<section id="id-s6" tabindex="-1"><h2><span class="idx" aria-hidden="true">06</span>Penyimpanan dan penghapusan</h2>
+<p>Data media sementara untuk pratinjau dan pencocokan dilepas dari memori saat data dibersihkan atau halaman dikeluarkan dari memori. Browser mengelola cache dan riwayat unduhan secara terpisah.</p>
+<p>Pengaturan lokal tetap tersimpan hingga Anda mengubahnya, menghapusnya, atau menghapus ekstensi dari Chrome. Gunakan “Hapus” untuk menghapus gambar penanda dan “Atur ulang” di bagian pintasan untuk mengembalikan pengaturan tombol ke nilai awal. Mengganti jenis penanda tidak menghapus gambar yang tersimpan. Menghapus ekstensi tidak menghapus file yang telah Anda simpan atau bagikan.</p></section>
+<section id="id-s7" tabindex="-1"><h2><span class="idx" aria-hidden="true">07</span>Penggunaan terbatas</h2>
+<p>Ekstensi ini mematuhi Kebijakan Data Pengguna Chrome Web Store, termasuk persyaratan Penggunaan Terbatas (Limited Use). Data hanya digunakan untuk menyediakan fitur yang dijelaskan di sini. Ekstensi tidak menjual data pengguna, menggunakannya untuk iklan atau analitik, maupun mengirimkannya kepada pengembang untuk ditinjau.</p>
+<p>Ekstensi ini tidak mengumpulkan nama, informasi kontak, lokasi, kredensial masuk, pesan pribadi, atau riwayat penjelajahan untuk pengembang. Ekstensi tidak melacak pengguna, membuat profil pengguna, atau menilai kelayakan kredit. Instagram dan penyedia medianya menangani permintaan sesuai kebijakan privasi masing-masing.</p></section>
+<section id="id-s8" tabindex="-1"><h2><span class="idx" aria-hidden="true">08</span>Perubahan dan kontak</h2>
+<p>Jika cara penanganan data berubah, kebijakan ini dan tanggal pembaruannya akan diperbarui. Untuk pertanyaan terkait privasi, gunakan informasi kontak atau dukungan pengembang di halaman Instagram Video Seek Bar di Chrome Web Store.</p><a class="contact" referrerpolicy="no-referrer" rel="noreferrer" href="https://chromewebstore.google.com/detail/instagram-video-seek-bar/bpdkfpbijbmoijlhpofnfblimiejcchn?hl=id">Lihat di Chrome Web Store<svg aria-hidden="true" focusable="false" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M6 6h12v12"/></svg></a></section>
+</div></div><footer class="closing"><p>Instagram Video Seek Bar adalah ekstensi independen. Ekstensi ini tidak disediakan atau didukung secara resmi oleh Instagram atau Meta.</p><a class="back" href="#id">Kembali ke atas<svg aria-hidden="true" focusable="false" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a></footer></article>
+</main>
+<script>
+(() => {
+  'use strict';
+  const articles = Array.from(document.querySelectorAll('main article'));
+  const choice = document.getElementById('language');
+  const available = new Map(articles.map(node => [node.lang.toLowerCase(), node]));
+  const getLanguage = requested => {
+    const key = requested.replaceAll('_', '-').toLowerCase();
+    if (available.has(key)) return available.get(key);
+    const base = key.split('-')[0];
+    if (base === 'zh') return available.get(/-(hant|hk|tw|mo)\b/.test(key) ? 'zh-tw' : 'zh-cn');
+    if (base === 'pt') return available.get('pt-br');
+    if (base === 'in') return available.get('id');
+    return available.get(base);
+  };
+  const defaultPage = (navigator.languages || [navigator.language]).map(getLanguage).find(Boolean) || available.get('en');
+  let current, sections = [], last = null;
+  function highlight() {
+    let index = 0;
+    for (const [i, s] of sections.entries()) {
+      if (s.getBoundingClientRect().top <= Math.min(130, innerHeight * .25)) index = i;
+    }
+    if (scrollY + innerHeight >= document.documentElement.scrollHeight - 2) index = sections.length - 1;
+    if (index === last) return;
+    last = index;
+    current.querySelectorAll('aside a').forEach((link,i) => {
+      if (index === i) link.setAttribute('aria-current','location');
+      else link.removeAttribute('aria-current');
+    });
+  }
+  function display() {
+    const hash = location.hash.slice(1);
+    const hashLocale = hash.split('-s')[0];
+    const page = getLanguage(hashLocale) || defaultPage;
+    if (page !== current) {
+      current = page;
+      for (const article of articles) {
+        article.hidden = article !== page;
+        if (article === page) article.setAttribute('aria-current','true');
+        else article.removeAttribute('aria-current');
+      }
+      choice.value = page.lang;
+      choice.setAttribute('aria-label',page.dataset.language);
+      document.documentElement.lang = page.lang;
+      document.title = page.querySelector('h1').textContent + ' | Instagram Video Seek Bar';
+      document.querySelector('meta[name=description]').content = page.querySelector('.intro').textContent;
+      sections = Array.from(page.querySelectorAll('section'));
+      last = null;
+    }
+    const destination = document.getElementById(hash);
+    page.querySelector('details').open = false;
+    if (destination && page.contains(destination) && destination.tagName === 'SECTION') {
+      destination.focus({preventScroll:true});
+      destination.scrollIntoView({block:'start'});
+    } else {
+      window.scrollTo(0,0);
+    }
+    highlight();
+  }
+  choice.addEventListener('change', () => { location.hash = choice.value; });
+  document.querySelectorAll('.jump,.back').forEach(a => a.addEventListener('click',e=>{
+    if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    if(a.hash === location.hash) {
+      e.preventDefault();
+      display();
+    }
+  }));
+  window.addEventListener('hashchange',display);
+  window.addEventListener('pageshow',e=>{if(e.persisted)display()});
+  window.addEventListener('scroll',highlight,{passive:true});
+  window.addEventListener('resize',highlight);
+  display();
+  document.querySelector('.choose').hidden=false;
+  document.querySelector('.fallback').hidden=true;
+})();
+</script>
+</body>
+</html>
